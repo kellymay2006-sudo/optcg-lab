@@ -56,7 +56,25 @@ export const op18Mr0MsAllSunday046: CharacterCard = {
             distribution: "each"
           }
         ]
-      }
+      },
+      {
+        trigger: "onOpponentAttack",
+        costs: [{ cost: "trashFromHand", amount: 1 }],
+        actions: [
+          {
+            action: "setBasePower",
+            target: {
+              player: "self",
+              zones: ["leader"],
+              count: { amount: 1 },
+              filters: [{ filter: "trait", value: "Baroque Works", match: "includes" }],
+            },
+            value: 7000,
+            duration: "thisTurn",
+          },
+        ],
+        optional: true,
+      },
     ]
   },
   i18n: op18Mr0MsAllSunday046I18n,

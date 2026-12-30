@@ -30,7 +30,10 @@ export function fastApply(state: MatchState, command: EngineCommand): { state: M
 /** Trim append-only histories; the rules never read old entries for legality. */
 export function trimmed(state: MatchState): MatchState {
   const s = state as any;
-  return { ...s, logHistory: [], commandHistory: [], eventHistory: s.eventHistory.slice(-50), capabilityHistory: [] };
+  // Answered prompts are never read again; keep the last few plus anything still pending.
+  const q = s.promptQueue as Array<{ status: string }>;
+  const promptQueue = q.length > 12 ? q.filter((p, i) => p.status === "pending" || i >= q.length - 8) : q;
+  return { ...s, promptQueue, logHistory: [], commandHistory: [], eventHistory: s.eventHistory.slice(-50), capabilityHistory: [] };
 }
 
 /** Clone-and-mutate: no Immer proxies at all. Fastest path for search rollouts. */

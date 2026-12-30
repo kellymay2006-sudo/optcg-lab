@@ -436,3 +436,4 @@ export { op18ShootDownThatFlag038 } from "./op18-038-shoot-down-that-flag.ts";
 export { op18StopFighting020 } from "./op18-020-stop-fighting.ts";
 export { op18TenFingerPistol115 } from "./op18-115-ten-finger-pistol.ts";
 export { op18ThisKingdomIsDoomedYouCanTSaveIt058 } from "./op18-058-this-kingdom-is-doomed-you-can-t-save-it.ts";
+export { st38DoYouRealizeWhoIAm016 } from "./st38-016-do-you-realize-who-i-am.ts";

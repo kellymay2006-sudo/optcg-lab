@@ -149,3 +149,4 @@ export { op18MonkeyDLuffy022 } from "./op18-022-monkey-d-luffy.ts";
 export { op18MsAllSunday041 } from "./op18-041-ms-all-sunday.ts";
 export { op18SaintGunko060 } from "./op18-060-saint-gunko.ts";
 export { op18Spandam079 } from "./op18-079-spandam.ts";
+export { st38Mr0Crocodile001 } from "./st38-001-mr-0-crocodile.ts";

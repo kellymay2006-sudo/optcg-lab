@@ -24,11 +24,38 @@ import type { ContinuousCostProcess, MatchSeat, MatchState } from "../types.ts";
 // command bookkeeping must not reset a player's saved choice. K.O. history is
 // the sole history input read by those evaluators; retain the full event facts.
 const immutableInputs = new WeakMap<MatchState, string>();
+
+// Fingerprints are pure functions of the state. While a caller only reads the
+// state (settlement, legal-move listing, bot decisions) one value can be reused
+// instead of serializing the whole match again for every power or cost lookup.
+let readScope: { state: MatchState; fingerprint: string | undefined } | null = null;
+export function withStableContinuousCostReads<T>(state: MatchState, read: () => T): T {
+  if (readScope?.state === state) return read();
+  const outer = readScope;
+  readScope = { state, fingerprint: undefined };
+  try {
+    return read();
+  } finally {
+    readScope = outer;
+  }
+}
+
 export function continuousCostFingerprint(state: MatchState): string {
+  if (readScope?.state === state)
+    return (readScope.fingerprint ??= computeContinuousCostFingerprint(state));
+  return computeContinuousCostFingerprint(state);
+}
+
+const numericCards = (state: MatchState) =>
+  Object.values(state.cards).filter((card) => card.zone !== "deck");
+
+function computeContinuousCostFingerprint(state: MatchState): string {
   let inputs = immutableInputs.get(state);
   if (inputs === undefined)
     inputs = JSON.stringify({
-      cards: state.cards,
+      // Cards face down in a deck are never read by a continuous effect; their
+      // order and count are already part of players.
+      cards: numericCards(state),
       players: state.players,
       modifiers: state.modifiers,
       activeSeat: state.activeSeat,
@@ -153,8 +180,9 @@ function costModel(state: MatchState) {
           hasKeywordRead(effect) ||
           powerProfile.numericNegationTargets.has(source.instanceId)),
     );
+  const live = Object.values(state.cards);
   const printed = Object.fromEntries(
-    Object.values(state.cards).map((card) => [card.instanceId, baseCost(getCard(card.cardId))]),
+    live.map((card) => [card.instanceId, baseCost(getCard(card.cardId))]),
   );
   const resolvedBases = Object.fromEntries(
     Object.keys(printed).map((id) => [id, getResolvedSetBaseCost(state, id)]),
@@ -162,7 +190,12 @@ function costModel(state: MatchState) {
   const temporary = Object.fromEntries(
     Object.keys(printed).map((id) => [id, getCostModifierTotal(state, id)]),
   );
+  const settledBases = { ...printed };
+  for (const id of Object.keys(printed))
+    if (resolvedBases[id] !== null && resolvedBases[id] !== undefined)
+      settledBases[id] = resolvedBases[id];
   const baseCosts = (node: ContinuousCostProcess): Record<string, number> => {
+    if (Object.keys(node.baseCostContributions ?? {}).length === 0) return { ...settledBases };
     const result = { ...printed };
     for (const id of Object.keys(result)) {
       const settings = Object.values(node.baseCostContributions ?? {}).flatMap((entry) =>
@@ -189,10 +222,10 @@ function costModel(state: MatchState) {
     return result;
   };
   const printedPowers = Object.fromEntries(
-    Object.values(state.cards).map((card) => [card.instanceId, basePower(getCard(card.cardId))]),
+    live.map((card) => [card.instanceId, basePower(getCard(card.cardId))]),
   );
   const donPowers = Object.fromEntries(
-    Object.values(state.cards).map((card) => [
+    live.map((card) => [
       card.instanceId,
       card.controller === state.activeSeat ? card.attachedDon * 1000 : 0,
     ]),
@@ -310,28 +343,40 @@ function costModel(state: MatchState) {
   // with field-only reads; do not enumerate their factorial interleavings.
   const allIds = Object.keys(printed);
   const numericNegation = hasInPlayNegation(state);
+  // Track cost ("c") and power ("p") separately: a power change can never
+  // alter a cost read, so those effects commute and need no order search.
+  type Property = "c" | "p";
   const footprints = new Map(
     entries.map((entry) => {
-      const writes = new Set(
-        entry.actions.flatMap((action) => numericTargetScope(state, entry.source, action.target)),
-      );
-      const reads = new Set<string>(numericNegation ? allIds : []);
+      const writes = new Set<string>();
+      const reads = new Set<string>();
+      const read = (ids: Iterable<string>, ...properties: Property[]) => {
+        for (const id of ids) for (const property of properties) reads.add(id + property);
+      };
       // Conditions may read other cards or power that itself depends on cost.
-      if (hasLiveCostRead(entry.effect.conditions) || hasDerivedRead(entry.effect.conditions))
-        allIds.forEach((id) => reads.add(id));
+      if (numericNegation || hasDerivedRead(entry.effect.conditions)) read(allIds, "c", "p");
+      else if (hasLiveCostRead(entry.effect.conditions)) read(allIds, "c");
       for (const action of entry.actions) {
-        if (hasLiveCostRead(action.target) || hasCurrentPowerRead(action.target))
-          writes.forEach((id) => reads.add(id));
+        const scope = numericTargetScope(state, entry.source, action.target);
+        const written: Property =
+          action.action === "modifyCost" || action.action === "setBaseCost" ? "c" : "p";
+        for (const id of scope) writes.add(id + written);
+        if (hasCurrentPowerRead(action.target)) read(scope, "c", "p");
+        else if (hasLiveCostRead(action.target)) read(scope, "c");
+        const condition = "condition" in action ? action.condition : undefined;
+        const group =
+          action.action === "modifyCost" || action.action === "modifyPower"
+            ? action.valuePerCardGroup
+            : undefined;
         if (
-          hasLiveCostRead("condition" in action ? action.condition : undefined) ||
-          hasDerivedRead("condition" in action ? action.condition : undefined) ||
-          ((action.action === "modifyCost" || action.action === "modifyPower") &&
-            action.valuePerCardGroup) ||
+          hasDerivedRead(condition) ||
+          hasDerivedRead(group) ||
           (action.action === "modifyPower" && action.valuePerDifferentNameOn) ||
           action.action === "setBasePowerFrom" ||
           hasIndirectDerivedRead(action.target)
         )
-          allIds.forEach((id) => reads.add(id));
+          read(allIds, "c", "p");
+        else if (hasLiveCostRead(condition) || hasLiveCostRead(group)) read(allIds, "c");
       }
       return [entry.id, { writes, reads }] as const;
     }),
@@ -595,13 +640,13 @@ export function settleContinuousCosts(state: MatchState): boolean {
         };
   try {
     for (;;) {
-      const normalized = model.normalize(node);
-      node = normalized.node;
-      const outcomes = model.outcomes(node);
-      if (outcomes.size === 1) {
+      const settled = withStableContinuousCostReads(state, () => {
+        node = model.normalize(node).node;
+        const outcomes = model.outcomes(node);
+        if (outcomes.size !== 1) return undefined;
         const final = outcomes.values().next().value;
         if (!final) throw new Error("Cyclic continuous cost component requires judge review");
-        state.continuousCosts = {
+        return {
           fingerprint,
           contributions: final.contributions,
           values: model.values(final),
@@ -612,6 +657,9 @@ export function settleContinuousCosts(state: MatchState): boolean {
           powerContributions: final.powerContributions,
           baseCostContributions: final.baseCostContributions,
         };
+      });
+      if (settled) {
+        state.continuousCosts = settled;
         return true;
       }
       const candidates = model.choices(node);

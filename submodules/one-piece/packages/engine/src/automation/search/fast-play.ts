@@ -2,6 +2,7 @@ import { applyCommand, getLegalCommands } from "../../core.ts";
 import type { EngineCommand, MatchSeat, MatchState } from "../../types.ts";
 import type { OnePieceBotAgent, OnePieceBotDecisionContext } from "../bot-strategies.ts";
 import { resolveBotPromptCommand } from "../bot-harness.ts";
+import { withStableContinuousCostReads } from "../../engine/continuous-cost.ts";
 
 /** Strip append-only history so state copies stay cheap during search. */
 export function slim(state: MatchState): MatchState {
@@ -71,7 +72,8 @@ export function stepSafe(
   ctx: OnePieceBotDecisionContext,
   apply: ApplyFn,
 ): { state: MatchState; command: EngineCommand | null; accepted: boolean; fallback: boolean } {
-  const { command } = nextCommand(state, agents, ctx);
+  // Listing legal moves and choosing one never changes the state.
+  const { command } = withStableContinuousCostReads(state, () => nextCommand(state, agents, ctx));
   if (!command) return { state, command: null, accepted: false, fallback: false };
   const r = apply(state, command);
   if (r.accepted) return { state: r.state, command, accepted: true, fallback: false };

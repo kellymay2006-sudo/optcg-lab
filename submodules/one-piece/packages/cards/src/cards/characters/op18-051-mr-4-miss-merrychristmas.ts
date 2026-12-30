@@ -28,6 +28,35 @@ export const op18Mr4MissMerryChristmas051: CharacterCard = {
   effect:
     "[DON!! x1] This Character gains +1000 power.[On Play] You may rest 5 of your DON!! cards: Place up to 1 Character with a cost of 6 or less and up to 1 Character with a cost of 5 or less at the bottom of the owner's deck in any order of the owner's choosing.",
   effects: {
+    effects: [
+      {
+        trigger: "onPlay",
+        costs: [{ cost: "restDon", amount: 5 }],
+        actions: [
+          {
+            action: "returnToDeck",
+            target: { player: "any", zones: ["character"], count: { amount: 2, upTo: true } },
+            targetGroups: [
+              {
+                player: "any",
+                zones: ["character"],
+                count: { amount: 1, upTo: true },
+                filters: [{ filter: "cost", comparison: "lte", value: 6 }],
+              },
+              {
+                player: "any",
+                zones: ["character"],
+                count: { amount: 1, upTo: true },
+                filters: [{ filter: "cost", comparison: "lte", value: 5 }],
+              },
+            ],
+            position: "bottom",
+            order: "any",
+          },
+        ],
+        optional: true,
+      },
+    ],
     permanentEffects: [
       {
         conditions: [

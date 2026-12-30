@@ -2355,3 +2355,4 @@ export { op18Yamakaji112 } from "./op18-112-yamakaji.ts";
 export { op18Yokozuna037 } from "./op18-037-yokozuna.ts";
 export { op18Zambai066 } from "./op18-066-zambai.ts";
 export { op18ZoroSogeking027 } from "./op18-027-zoro-sogeking.ts";
+export { st38Mr0Crocodile008 } from "./st38-008-mr-0-crocodile.ts";
