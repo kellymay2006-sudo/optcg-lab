@@ -87,7 +87,7 @@
     return jobs;
   };
   $("optPreview").onclick = async () => {
-    if (opt.run) return; stale(); const turn = planTurn, out = $("optPlanOut"), say = (h) => { out.innerHTML = h; };
+    if (opt.run) return; stale(); stopOwner("optimizer"); /* drop an older speed check so this one starts now */ const turn = planTurn, out = $("optPlanOut"), say = (h) => { out.innerHTML = h; };
     $("optPlan").classList.remove("hidden"); say("Working out the combinations…");
     const errs = [], chosen = opt.opps.filter((o) => o.on);
     if (!opt.deck) errs.push("Enter a legal original deck."); if (!chosen.length) errs.push("Choose at least one opponent.");
