@@ -5,8 +5,14 @@
  */
 import { BALANCED_POLICY, AGGRESSIVE_POLICY, createHeuristicAgent, type HeuristicPolicy } from "../heuristic-strategy.ts";
 import type { OnePieceBotAgent } from "../bot-strategies.ts";
+import { createSmartAgent, SMART_WEIGHTS, type SmartWeights } from "../smart-strategy.ts";
 
-export type PlayPolicy = Partial<Omit<HeuristicPolicy, "style">> & { style?: "balanced" | "aggressive" };
+export type PlayPolicy = Partial<Omit<HeuristicPolicy, "style">> & {
+  style?: "balanced" | "aggressive";
+  /** "classic" = the original heuristic bot, kept for before/after comparisons. */
+  brain?: "classic" | "smart";
+  weights?: Partial<SmartWeights>;
+};
 export interface PlaybookEntry { policy: PlayPolicy; gain: number; games: number; updated: string; history?: Array<{ date: string; gain: number }> }
 export type Playbook = Record<string, PlaybookEntry>;
 
@@ -26,7 +32,8 @@ export function policyFor(leader: string | undefined, override?: PlayPolicy | nu
 export function agentFor(leader: string | undefined, override?: PlayPolicy | null): OnePieceBotAgent {
   const key = `${leader ?? "-"}|${override ? JSON.stringify(override) : ""}|${leader && PB[leader] ? JSON.stringify(PB[leader].policy) : ""}`;
   let a = cache.get(key);
-  if (!a) { a = createHeuristicAgent(`pb-${leader ?? "base"}`, policyFor(leader, override)); cache.set(key, a); }
+  if (!a) { const pol: any = policyFor(leader, override), name = `pb-${leader ?? "base"}`;
+    a = pol.brain === "classic" ? createHeuristicAgent(name, pol) : createSmartAgent(name, pol, { ...SMART_WEIGHTS, ...(pol.weights ?? {}) }); cache.set(key, a); }
   return a;
 }
 

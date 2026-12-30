@@ -9,12 +9,11 @@ import { setPlaybook } from "./playbook.ts";
 if (process.env.OPTCG_PLAYBOOK && _ex(process.env.OPTCG_PLAYBOOK)) setPlaybook(JSON.parse(_rd(process.env.OPTCG_PLAYBOOK, "utf8")));
 import { appendFileSync, readFileSync } from "node:fs";
 import { createMatch } from "../../core.ts";
-import { agentFor } from "./playbook.ts";
 import type { MatchConfig, MatchSeat } from "../../types.ts";
 import { cloneApply, trimmed } from "./fast-apply.ts";
 import { stepSafe } from "./fast-play.ts";
-import { createSearchAgent, DEFAULT_SEARCH } from "./search-agent.ts";
-import type { OnePieceBotAgent } from "../bot-strategies.ts";
+import { DEFAULT_SEARCH } from "./search-agent.ts";
+import { makeBot } from "./agents.ts";
 
 const arg = (n: string, d?: string) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3) ?? d;
 const decks: Array<{ name: string; leader: string; main: string[] }> = JSON.parse(readFileSync(arg("decks")!, "utf8"));
@@ -31,7 +30,7 @@ for (let i = 0; i < decks.length; i++) for (let j = i; j < decks.length; j++) {
 }
 const mine = jobs.filter((_, n) => n % shards === shard);
 
-const mkAgent = (d: { leader: string }): OnePieceBotAgent => { const h = agentFor(d.leader); return bot === "deep" ? createSearchAgent("deep", { ...DEFAULT_SEARCH, budget, rollout: h }) : h; };
+const mkAgent = (d: { leader: string }) => makeBot(bot, d.leader, budget);
 const pc = (d: (typeof decks)[number], seat: string) => ({ playerName: seat, leaderCardId: d.leader, mainDeck: [...d.main], donDeckCount: 10 });
 
 for (const [i, j, k] of mine) {
