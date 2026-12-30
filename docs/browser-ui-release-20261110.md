@@ -1,5 +1,7 @@
 # Browser UI release: 2026-11-10
 
+> Superseded 2026-12-30: Pages builds the worker from source again, because the pinned runtime lacks the new cards, the new bots and the Deck Variation Optimizer. The engine suite, browser smoke tests and a browser-versus-command-line replay of 96 optimizer games were checked first. The pinned file is kept; set OPTCG_BROWSER_RELEASE=1 to go back to it.
+
 This release publishes the tested navigation, card inspector, replay UI and multi-deck serial queue. It deliberately excludes in-progress training and experimental bot source changes.
 
 Pages uses OPTCG_BROWSER_RELEASE=1 to copy the checked-in, checksum-verified worker.release.js artifact. It is the browser runtime already verified locally with the UI, including portable trace hashing and correct starting order. The runtime artifact is pinned separately from ongoing backend development. Default local build.py behavior still builds source. Do not refresh this artifact without an explicit runtime release and engine/browser verification.

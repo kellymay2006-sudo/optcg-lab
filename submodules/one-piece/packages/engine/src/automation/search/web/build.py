@@ -15,7 +15,7 @@ if os.environ.get("OPTCG_BROWSER_RELEASE") == "1":
     open(os.path.join(out, "worker.js"), "wb").write(release_bytes)
 else:
     subprocess.run(["bun", "build", "src/automation/search/web/worker.ts", "--target=browser", "--minify", f"--outfile={out}/worker.js"], cwd=engine, check=True)
-fields = [("meta","Current meta (EB-05)"),("op18-community","OP-18 community lists"),("op18-preview","OP-18 preview (all 22)"),("meta-op16","OP-16 era"),("classic-2024","Classic 2023–24 (Extra)"),("test-decks","Engine test decks")]
+fields = [("meta","Current meta (EB-05)"),("op18-community","OP-18 community lists"),("op18-preview","OP-18 preview (all 22)"),("meta-op16","OP-16 era"),("classic-2024","Classic 2023–24 (Extra)"),("test-decks","Engine test decks"),("my-matchup","My matchup: Crocodile vs Xebec")]
 data = {}
 for k, label in fields:
     d = json.load(open(os.path.join(search, "decks", f"{k}.json")))
@@ -40,5 +40,5 @@ def script_json(value):
     # HTML parses </script> before JavaScript parses string literals.
     return json.dumps(value, separators=(",", ":")).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
-html = open(os.path.join(here, "index.src.html"), encoding="utf-8").read().replace("__NIGHTLY__", script_json(nightly)).replace("__FIELDS__", script_json(data)).replace("__IMGS__", script_json(imgs))
+html = open(os.path.join(here, "index.src.html"), encoding="utf-8").read().replace("__OPTIMIZER_JS__", open(os.path.join(here, "optimizer-ui.js"), encoding="utf-8").read()).replace("__NIGHTLY__", script_json(nightly)).replace("__FIELDS__", script_json(data)).replace("__IMGS__", script_json(imgs))
 open(os.path.join(out, "index.html"), "w", encoding="utf-8", newline="\n").write(html); print("built", out)

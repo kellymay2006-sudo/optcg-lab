@@ -5,6 +5,8 @@
  *   {type:"run", id, jobs, bot, budget} -> {type:"result", id, result}... then {type:"done", id}
  *   {type:"replay", id, job, bot, budget} -> {type:"replay", id, replay}
  *   {type:"cards", id, ids}             -> {type:"cards", id, cards} (name, type, cost, power, counter, colors, trigger, text)
+ *   {type:"pool", id, leader}           -> {type:"pool", id, cards} (every card this leader may play)
+ *   {type:"optVariations"|"optPlan"|"optSurvivors"|"optAnalyse", id, ...} -> same type, {value} (Deck Variation Optimizer)
  */
 import "@tcg/op-cards";
 import { getCard, hasCard } from "@tcg/op-cards";
@@ -14,6 +16,7 @@ import { playReplay } from "../replay.ts";
 import { leaders, poolFor, deckToText } from "../decklist.ts";
 import { features, pairSynergy, isOld } from "../synergy.ts";
 import { poolScores, buildDeck } from "../builder.ts";
+import { analyse, makePlan, makeVariations, survivors } from "../optimizer.ts";
 import { setPlaybook, describePolicy } from "../playbook.ts";
 
 self.onmessage = (e: MessageEvent<any>) => {
@@ -39,6 +42,16 @@ self.onmessage = (e: MessageEvent<any>) => {
           color: c.color ?? [], traits: c.traits ?? [], trigger: /\[Trigger\]/i.test(text), blocker: /\[Blocker\]/i.test(text), text };
       }
       post({ type: "cards", id: m.id, cards });
+    } else if (m.type === "pool") {
+      post({ type: "pool", id: m.id, cards: poolFor(m.leader).map((id) => { const c = getCard(id) as any; return { id, name: c.name, cost: c.cost ?? 0 }; }) });
+    } else if (m.type === "optVariations") {
+      post({ type: m.type, id: m.id, value: makeVariations(m.spec) });
+    } else if (m.type === "optPlan") {
+      post({ type: m.type, id: m.id, value: makePlan(m.variations, m.opponents, m.options) });
+    } else if (m.type === "optSurvivors") {
+      post({ type: m.type, id: m.id, value: survivors(m.wins, m.ids, m.opponents, m.keep) });
+    } else if (m.type === "optAnalyse") {
+      post({ type: m.type, id: m.id, value: analyse(m.input) });
     } else if (m.type === "leaders") {
       post({ type: "leaders", id: m.id, leaders: leaders().map((l: any) => ({ id: l.id, name: l.name, color: l.color, traits: l.traits ?? [] })) });
     } else if (m.type === "combos") {

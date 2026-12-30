@@ -82,6 +82,15 @@ button:focus-visible,summary:focus-visible,[data-card]:focus-visible{outline:3px
 @media(max-width:900px){.watch{grid-template-columns:1fr}.launch-grid{grid-template-columns:1fr}.launch{min-height:0}.launch p{margin:8px 0 18px}.log{max-height:300px}}
 @media(max-width:600px){nav .more-menu{left:0;right:auto}header{padding-top:18px}h2{font-size:24px}.welcome{padding:22px}.board{padding:10px}.board-zones{gap:10px}.mini,.mini.lead{width:65px}.handrow .cg{width:52px}.zone{gap:8px}nav button,nav summary{padding:9px 11px;font-size:13px}.ctrl .btn{font-size:12px}.life-count{font-size:17px}.launch{padding:18px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Deck Variation Optimizer */
+.opt-cards{display:grid;gap:8px}.opt-row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:6px 10px}.opt-row .cimg,.opt-row .ctext{width:40px}.opt-row .ctext{font-size:7px;overflow:hidden;padding:2px}.opt-row small{display:block;color:var(--mute)}
+.opt-row .set{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.opt-row select,.opt-row .btn{width:auto;min-height:44px}.opt-row.cut{border-color:var(--accent)}.opt-row.lock{background:var(--chip)}
+.opt-opps{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:4px 10px}.opt-opps label,.opt-check{display:flex;gap:10px;align-items:center;min-height:44px;margin:0;color:var(--ink);font-size:15px}.opt-opps input,.opt-check input{width:20px;height:20px;flex:0 0 auto}.opt-opps b{display:block;margin:10px 0 2px;font-size:13px;color:var(--mute)}
+#optTable th{padding:0}#optTable th button{all:unset;cursor:pointer;display:block;padding:10px 8px;box-sizing:border-box;width:100%}#optTable th button:focus-visible{outline:3px solid var(--accent)}#optTable td:first-child,#optTable th:first-child{position:sticky;left:0;background:var(--panel);z-index:1;min-width:170px;max-width:240px}#optTable td{vertical-align:top}#optTable small{display:block;color:var(--mute);white-space:nowrap}#optTable tr.base td{background:var(--chip)}
+.opt-opps .ctext{width:40px;height:40px;min-height:0;aspect-ratio:auto;font-size:7px;padding:2px;overflow:hidden;flex:0 0 auto}#optSummary .chip .btn{display:block;margin-top:10px}
+.opt-chg{line-height:1.4}.opt-chg .hi,.opt-chg .lo{white-space:normal}.opt-warn{border-left:4px solid var(--mid);background:var(--chip);border-radius:8px;padding:10px 14px;margin:8px 0}
+@media(max-width:600px){.opt-row{grid-template-columns:36px minmax(0,1fr)}.opt-row .set{grid-column:1/-1;justify-content:flex-start}textarea,select,input{font-size:16px}#optTable td:first-child,#optTable th:first-child{min-width:140px;max-width:150px}}
 </style>
 </head>
 <body>
@@ -94,6 +103,7 @@ button:focus-visible,summary:focus-visible,[data-card]:focus-visible{outline:3px
   <button data-tab="home" class="on" aria-current="page">Start</button>
   <button data-tab="watch">Watch game</button>
   <button data-tab="test">Test deck</button>
+  <button data-tab="optimize">Optimize deck</button>
   <button data-tab="stats">Your cards</button>
   <button data-tab="batches">Batch queue</button>
   <details id="moreNav"><summary>More tools</summary><div class="more-menu">
@@ -179,6 +189,41 @@ button:focus-visible,summary:focus-visible,[data-card]:focus-visible{outline:3px
     <div class="card"><h3 style="margin-top:0">Cards</h3>
       <p class="mute" style="margin-top:0;font-size:13px">“Played” = how often a copy got used. “Win lift” = win rate in games where it was used minus the deck's win rate. “Stuck” = copies left in hand at game end. Low played + high stuck = a cut candidate.</p>
       <div class="scroll"><table id="cards"></table></div></div>
+  </div>
+</section>
+
+<section id="tab-optimize" class="hidden">
+  <div class="intro"><div class="eyebrow">Deck Variation Optimizer</div><h2>Which card changes actually help?</h2><p>Pick cards to try and cards you could cut. Every legal version plays real games against the decks you choose, using the same shuffles as your original.</p></div>
+  <div class="grid2">
+    <div class="card"><h3 class="section-title"><span>1</span> Your original deck</h3>
+      <label for="optPreset">Start from a ready-made deck</label><select id="optPreset"></select>
+      <label for="optDeck">Deck list (50 cards plus leader)</label><textarea id="optDeck" spellcheck="false" style="min-height:140px"></textarea><div class="msgs" id="optDeckMsg" role="status"></div></div>
+    <div class="card"><h3 class="section-title"><span>2</span> Cards to try</h3>
+      <label for="optSearch">Card name or number</label><div class="row"><input id="optSearch" list="optPool" autocomplete="off" placeholder="e.g. OP18-047"><datalist id="optPool"></datalist><button class="btn" id="optAdd" style="flex:0 0 auto;min-width:0">Add card</button></div>
+      <div class="msgs err" id="optAddMsg" role="status"></div><p class="mute" style="font-size:13px">Minimum and maximum are total copies in the finished deck.</p><div class="opt-cards" id="optAdds"></div></div>
+  </div>
+  <div class="card"><h3 class="section-title"><span>3</span> Cards you could cut</h3><p class="mute" style="margin-top:0">Every card stays as it is unless you choose “Can cut”. Lock a card to make sure it never changes.</p><div class="opt-cards" id="optCuts"></div></div>
+  <div class="grid2">
+    <div class="card"><h3 class="section-title"><span>4</span> Opponents</h3><p id="optOppCount" class="mute" style="margin-top:0"></p><div class="opt-opps" id="optOpps"></div>
+      <details style="margin-top:12px"><summary>Paste another opponent deck</summary><label for="optOppName">Name</label><input id="optOppName" maxlength="60"><label for="optOppText">Deck list</label><textarea id="optOppText" spellcheck="false" style="min-height:110px"></textarea><button class="btn ghost" id="optOppAdd" style="margin-top:8px">Add opponent</button><div class="msgs" id="optOppMsg" role="status"></div></details></div>
+    <div class="card"><h3 class="section-title"><span>5</span> Testing</h3>
+      <div class="row"><div><label for="optGames">Games per deck, per opponent</label><input id="optGames" type="number" min="2" max="5000" step="2" value="100"></div><div><label for="optBot">AI player</label><select id="optBot"><option value="fast">Fast</option><option value="deep">Deep (stronger, much slower)</option></select></div></div>
+      <label class="opt-check"><input type="checkbox" id="optEff" checked> Efficient mode: drop weak decks early</label>
+      <label class="opt-check"><input type="checkbox" id="optVal" checked> Confirm the finalists with fresh games</label>
+      <div class="row"><div><label for="optFinal">Finalists</label><input id="optFinal" type="number" min="1" max="20" value="5"></div><div><label for="optValGames">Fresh games per finalist, per opponent</label><input id="optValGames" type="number" min="2" max="10000" step="2" value="400"></div></div>
+      <p class="note">Half of all games go first and half go second. Each leader uses its trained playbook where one exists. Efficient mode always confirms its finalists.</p>
+      <button class="btn" id="optPreview">Check the plan</button></div>
+  </div>
+  <div class="card hidden" id="optPlan"><h3 style="margin-top:0">Before you run</h3><div id="optPlanOut" aria-live="polite"></div>
+    <div class="ctrl"><button class="btn" id="optRun" disabled>Run the test</button><button class="btn ghost hidden" id="optStop">Stop and show results so far</button></div><div class="bar"><i id="optProg"></i></div><div class="mute" id="optText" role="status"></div></div>
+  <button class="btn ghost hidden" id="optLast">Show my last results</button>
+  <div class="hidden" id="optOut">
+    <div class="card" id="optSummary"></div>
+    <div class="grid2"><div class="card" id="optCopies"></div><div class="card" id="optRemove"></div></div>
+    <div class="card"><h3 style="margin-top:0">Every variation</h3><p class="mute" style="margin-top:0;font-size:13px">Tap a heading to sort. Changes are in percentage points (pp) against your original on the same games. Ranges are 95% for the whole table at once.</p>
+      <div class="ctrl"><select id="optSet" aria-label="Which games to show" style="width:auto"></select><button class="btn ghost" id="optCsv">Download table (CSV)</button><button class="btn ghost" id="optTxt">Download all deck lists</button><button class="btn ghost" id="optJson">Download raw results</button></div>
+      <div class="scroll"><table id="optTable"></table></div></div>
+    <div class="card hidden" id="optListCard"><h3 style="margin-top:0" id="optListName" tabindex="-1"></h3><textarea id="optList" readonly aria-label="Deck list" style="min-height:300px"></textarea><div class="ctrl"><button class="btn" id="optCopy">Copy list</button><button class="btn ghost" id="optUse">Open in Test deck</button><span class="mute" id="optCopyMsg" role="status"></span></div></div>
   </div>
 </section>
 
@@ -299,8 +344,8 @@ button:focus-visible,summary:focus-visible,[data-card]:focus-visible{outline:3px
     <p><b>Fields</b> are real lists: current EB-05 meta, OP-18 lists from X and LogDuel, OP-16 era decks, and classic 2023–24 decks for Extra Regulation.</p>
     <h3>Known limits (be skeptical of close numbers)</h3>
     <ul>
-      <li>The bots now hold DON!! for leaders that turn it into defense (like OP13-001 Luffy), but they still rarely save DON!! for [Counter] Events, so counter-event-heavy decks are a bit under-rated.</li>
-      <li>11 cards still have no coded effect (mostly OP-18 cards with unusual text). The OP-18 Karoo and Ms. All Sunday leaders are in.</li>
+      <li>The bots now hold DON!! for leaders that turn it into defense (like OP13-001 Luffy), and they play [Counter] Events on defense, but they are still bots and make mistakes.</li>
+      <li>A few cards still have no coded effect (mostly OP-18 cards with unusual text). The OP-18 Karoo and Ms. All Sunday leaders are in.</li>
       <li>The sim matched real-world matchup reports on 7 of 20 checked matchups before the latest fixes. Treat it as a research tool, not a tier list.</li>
     </ul>
     <p class="mute">Open source, for research: github.com/Porosays/optcg-lab. Card images and data © Bandai, images served by Limitless TCG and OPTCG API. This is an unofficial fan project.</p>
@@ -333,7 +378,7 @@ $("workers").value = Math.min(4, cores);
 /* ---------- tabs ---------- */
 document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
   document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("on", x === b));
-  for (const t of ["home", "batches", "test", "compare", "combos", "stats", "watch", "grid", "finds", "memory", "about"]) $("tab-" + t).classList.toggle("hidden", t !== b.dataset.tab);
+  for (const t of ["home", "batches", "test", "optimize", "compare", "combos", "stats", "watch", "grid", "finds", "memory", "about"]) $("tab-" + t).classList.toggle("hidden", t !== b.dataset.tab);
   document.querySelectorAll('nav button[data-tab]').forEach(x => { if(x === b) x.setAttribute('aria-current','page'); else x.removeAttribute('aria-current'); });
   $('moreNav').open = false;
   hidePop();
@@ -371,7 +416,7 @@ function runJobs(jobs, bot, nWorkers, onResult, options = {}) {
   let resolve;
   const promise = new Promise(r => resolve = r);
   const task = { id: ++batchSerial, title: options.title || "Deck test", owner: options.owner || "test",
-    jobs: JSON.parse(JSON.stringify(jobs)), bot, nWorkers: Math.max(1, Math.min(4, Math.floor(nWorkers) || 1)),
+    light: !!options.light, jobs: options.light ? jobs : JSON.parse(JSON.stringify(jobs)), bot, nWorkers: Math.max(1, Math.min(4, Math.floor(nWorkers) || 1)),
     onResult, resolve, results: [], errors: [], state: "Queued", stop: null };
   batchTasks.push(task); drawBatchQueue(); pumpBatches(); return promise;
 }
@@ -407,7 +452,7 @@ function executeBatch(t) {
       for(let i=0, count=Math.min(t.nWorkers,pending.length); i<count; i++) {
         const w=new Worker("worker.js"); ws.add(w);
         w.onmessage=e=>{if(finished)return; const m=e.data;
-          if(m.type==="result") { t.results.push(m.result); try { t.onResult(m.result); } catch(e) {errors.push(String(e));finish(false);} drawBatchQueue(); }
+          if(m.type==="result") { t.results.push(m.result); try { t.onResult(m.result); } catch(e) {errors.push(String(e));finish(false);} if(t.light) drawBatchQueueSoon(); else drawBatchQueue(); }
           else if(m.type==="error" && m.id!==-1) {errors.push(m.message||"Worker error"); finish(false);}
           else if(m.type==="done" && m.id!==-1) feed(w);
         };
@@ -418,12 +463,14 @@ function executeBatch(t) {
     } catch(e) {errors.push(String(e));finish(false);}
   });
 }
+let queueTimer = null; function drawBatchQueueSoon() { queueTimer ??= setTimeout(() => { queueTimer = null; drawBatchQueue(); }, 700); }
 function drawBatchQueue() {
   const openLists = new Set([...document.querySelectorAll("#batchHistory details[open]")].map(el=>el.dataset.batchList));
   const active=batchTasks.filter(t=>["Queued","Running"].includes(t.state));
   $("batchBanner").hidden=!active.length;
   $("batchBanner").innerHTML=active.length ? `<b>${esc(batchActive?.title || "Batch queue")}</b> · ${batchActive ? batchActive.results.length+" / "+batchActive.jobs.length+" games" : "Waiting"} · ${active.filter(t=>t.state==="Queued").length} queued. <button class="btn ghost" data-queue-open>View queue</button>` : "";
   $("batchHistory").innerHTML=batchTasks.slice().reverse().map(t=>{
+    if(t.light) return `<div class="card"><h3>#${t.id} ${esc(t.title)}</h3><p><b>${t.state}</b> · ${t.results.length} / ${t.jobs.length} games returned. Results are in Optimize deck.</p><progress max="${Math.max(1,t.jobs.length)}" value="${t.results.length}" style="width:100%"></progress>${["Queued","Running"].includes(t.state)?`<button class="btn ghost" data-cancel-batch="${t.id}">Stop this test</button>`:""}${t.errors.length?`<p class="err">${esc(t.errors[0])}. Partial results only.</p>`:""}</div>`;
     const by={}; for(const r of t.results){const key=JSON.stringify([r.aName,r.bName]); const x=by[key]??={a:r.aName,b:r.bName,n:0,aw:0,bw:0,stalled:0};x.n++;if(r.winner==="a")x.aw++;else if(r.winner==="b")x.bw++;else x.stalled++;}
     return `<div class="card"><h3>#${t.id} ${esc(t.title)}</h3><details data-batch-list="${t.id}" ${openLists.has(String(t.id))?"open":""}><summary>Exact deck lists for this test</summary>${[...new Map(t.jobs.flatMap(j=>[j.a,j.b]).map(d=>[d.name,d])).values()].map(d=>`<h4>${esc(d.name)}</h4><pre style="white-space:pre-wrap">${esc(toText(d))}</pre>`).join("")}</details><p><b>${t.state}</b> · ${t.results.length} / ${t.jobs.length} games returned</p><progress max="${Math.max(1,t.jobs.length)}" value="${t.results.length}" style="width:100%"></progress>${["Queued","Running"].includes(t.state)?`<button class="btn ghost" data-cancel-batch="${t.id}">${t.state==="Queued"?"Cancel queued test":"Stop this test"}</button>`:""}${t.errors.length?`<p class="err">${esc(t.errors[0])}. Partial results only.</p>`:""}<div style="overflow-x:auto"><table><tr><th>Build A</th><th>Build B</th><th>A wins</th><th>B wins</th><th>Stalled</th></tr>${Object.values(by).map(x=>`<tr><td>${esc(x.a)}</td><td>${esc(x.b)}</td><td>${x.aw}</td><td>${x.bw}</td><td>${x.stalled}</td></tr>`).join("")}</table></div></div>`;
   }).join("") || '<p class="mute">No batches yet.</p>';
@@ -934,6 +981,7 @@ function renderFieldPreview() {
   $("fieldPreview").innerHTML = f.decks.map((d) => `<div class=lt title="${esc(d.name)}">${lthumb(d.leader, true)}<span>${esc(d.name)}</span></div>`).join("");
 }
 $("field").addEventListener("change", renderFieldPreview); renderFieldPreview();
+__OPTIMIZER_JS__
 </script>
 </body>
 </html>
