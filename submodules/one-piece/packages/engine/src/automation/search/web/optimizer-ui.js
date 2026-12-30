@@ -7,7 +7,7 @@
   const p1 = (x) => Number.isFinite(x) ? (100 * x).toFixed(1) + "%" : "–";
   const num = (id, lo, hi, d) => { const n = Math.floor(+$(id).value); return Math.max(lo, Math.min(hi, Number.isFinite(n) ? n : d)); };
   const cname = (id) => CARDS[id]?.name ?? NAMES[id]?.name ?? opt.pool.get(id)?.name ?? id;
-  const speedKey = (bot) => "optcg-opt-speed-" + bot;
+  const speedKey = (bot) => "optcg-opt-speed2-" + bot;
   const timeText = (s) => s < 60 ? "under a minute" : s < 3600 ? `about ${Math.round(s / 60)} minutes` : `about ${(s / 3600).toFixed(1)} hours`;
   const workersN = () => Math.min(4, Math.max(1, +$("workers").value || 1));
 
@@ -107,8 +107,8 @@
     // Time real games on this device. They aren't counted in the results.
     let ms = store.get(speedKey(bot), null);
     if (!(ms?.at > Date.now() - 864e5 && ms.leader === opt.deck.leader && ms.opps === opps.map((o) => o.leader).join())) {
-      const w = workersN(), sample = Array.from({ length: bot === "deep" ? w : w * 3 }, (_, k) => ({ id: "speed", a: { ...opt.deck, name: "Original" }, b: opps[k % opps.length], k })), t0 = performance.now(); let n = 0;
-      const r = await runJobs(sample, bot, w, () => { n++; }, { title: "Speed check", owner: "optimizer", light: true });
+      const w = workersN(), sample = Array.from({ length: bot === "deep" ? w : w * 3 }, (_, k) => ({ id: "speed", a: { ...opt.deck, name: "Original" }, b: opps[k % opps.length], k })); let n = 0, t0 = performance.now();
+      const r = await runJobs(sample, bot, w, () => { n++; }, { title: "Speed check", owner: "optimizer", light: true, onStart: () => { t0 = performance.now(); } /* waiting in the queue is not playing time */ });
       if (n && !r.stopped) { ms = { per: (performance.now() - t0) / n, at: Date.now(), leader: opt.deck.leader, opps: opps.map((o) => o.leader).join() }; store.set(speedKey(bot), ms); } else ms = null;
     }
     if (turn !== planTurn) return;
@@ -130,7 +130,7 @@
         const [id, i] = g.tag.split("|"), o = opps[+i].name; ((wins[id] ??= {})[o] ??= [])[g.k] = g.broken || !g.winner ? -1 : g.winner === "a" ? 1 : 0; st.done++;
         const s = (performance.now() - st.t0) / 1000; $("optProg").style.width = Math.min(100, 100 * st.done / st.total) + "%";
         $("optText").textContent = `${title}: ${st.done.toLocaleString()} of up to ${st.total.toLocaleString()} games · ${timeText(s / st.done * (st.total - st.done))} left`;
-      }, { title: `Deck optimizer: ${title}`, owner: "optimizer", light: true });
+      }, { title: `Deck optimizer: ${title}`, owner: "optimizer", light: true, onStart: () => { if (!st.done) st.t0 = performance.now(); } });
       if (r.stopped) st.stopped = true; st.errors.push(...r.errors); return !st.stopped && !r.errors.length;
     };
     try {

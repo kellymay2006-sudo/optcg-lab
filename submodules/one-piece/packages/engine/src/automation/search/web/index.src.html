@@ -416,7 +416,7 @@ function runJobs(jobs, bot, nWorkers, onResult, options = {}) {
   let resolve;
   const promise = new Promise(r => resolve = r);
   const task = { id: ++batchSerial, title: options.title || "Deck test", owner: options.owner || "test",
-    light: !!options.light, jobs: options.light ? jobs : JSON.parse(JSON.stringify(jobs)), bot, nWorkers: Math.max(1, Math.min(4, Math.floor(nWorkers) || 1)),
+    light: !!options.light, onStart: options.onStart, jobs: options.light ? jobs : JSON.parse(JSON.stringify(jobs)), bot, nWorkers: Math.max(1, Math.min(4, Math.floor(nWorkers) || 1)),
     onResult, resolve, results: [], errors: [], state: "Queued", stop: null };
   batchTasks.push(task); drawBatchQueue(); pumpBatches(); return promise;
 }
@@ -429,7 +429,7 @@ function stopOwner(owner) { const t = batchTasks.find(t => t.owner === owner && 
 async function pumpBatches() {
   if (batchActive) return;
   const t = batchTasks.find(t => t.state === "Queued"); if (!t) return;
-  batchActive = t; t.state = "Running"; drawBatchQueue();
+  batchActive = t; t.state = "Running"; t.onStart?.(); drawBatchQueue();
   let outcome;
   try { outcome = await executeBatch(t); } catch (e) { outcome = { errors: [String(e)], stopped: false }; }
   t.errors = outcome.errors; t.state = outcome.stopped ? "Stopped" : t.errors.length || t.results.length !== t.jobs.length ? "Incomplete" : "Completed";
