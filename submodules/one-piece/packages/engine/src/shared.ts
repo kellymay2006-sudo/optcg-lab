@@ -191,8 +191,10 @@ export function effectBlocksForInstance(
   instanceId: string,
   trigger: EffectBlock["trigger"],
 ): EffectBlock[] {
-  if (effectsAreNegated(state, instanceId, trigger)) return [];
   const instance = getInstance(state, instanceId);
+  // Negation and added requirements only change blocks the card already has.
+  if (!effectBlocksFor(getCard(instance.cardId), trigger).length) return [];
+  if (effectsAreNegated(state, instanceId, trigger)) return [];
   // Modifier insertion order is effect resolution order (8-3-1-2).
   const additions = Object.values(state.modifiers).flatMap((modifier) => {
     const requirement = modifier.activationRequirements;

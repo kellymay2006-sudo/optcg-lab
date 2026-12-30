@@ -284,10 +284,6 @@ export function orderedPowerDependencies(state: MatchState) {
     next.add(to);
     edges.set(from, next);
   };
-  for (const card of Object.values(state.cards)) {
-    connect(key(card.instanceId, "basePower"), key(card.instanceId, "power"));
-    connect(key(card.instanceId, "baseCost"), key(card.instanceId, "cost"));
-  }
   for (const source of Object.values(state.cards)) {
     if (!["leader", "character", "stage", "hand"].includes(source.zone)) continue;
     (getCard(source.cardId).effects?.permanentEffects ?? []).forEach((effect, effectIndex) => {
@@ -429,7 +425,12 @@ export function orderedPowerDependencies(state: MatchState) {
       seeds.add(key(modifier.targetId, modifier.type));
   const reach = (start: ReadonlySet<string>) => {
     const reached = new Set(start);
-    for (const input of reached) for (const output of edges.get(input) ?? []) reached.add(output);
+    for (const input of reached) {
+      for (const output of edges.get(input) ?? []) reached.add(output);
+      // A card's base value always feeds its current value.
+      if (input.endsWith("/basePower")) reached.add(input.slice(0, -"basePower".length) + "power");
+      else if (input.endsWith("/baseCost")) reached.add(input.slice(0, -"baseCost".length) + "cost");
+    }
     return reached;
   };
   const intersects = (first: ReadonlySet<string>, second: ReadonlySet<string>) =>
