@@ -1,57 +1,57 @@
 # Matchup grid
 
-10120 games (0 broken), 4.12s avg/game
+10120 games (0 broken), 0.77s avg/game
 
 ## Ranking
 
 | deck | win% | games | going 1st | going 2nd |
 |---|---|---|---|---|
-| OP18 Karoo prototype — Par2Singular | 90% | 840 | 90% | 90% |
-| OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament) | 86% | 840 | 87% | 86% |
-| RG Luffy & Ace | 82% | 840 | 82% | 81% |
-| OP18 Blue Ms. All Sunday (sim-built) | 81% | 840 | 81% | 80% |
-| OP18 RU Karoo (sim-built) | 81% | 840 | 80% | 81% |
-| OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament) | 73% | 840 | 74% | 71% |
-| RB Sabo | 70% | 840 | 71% | 69% |
-| RG Luffy (OP13-001) | 63% | 840 | 62% | 63% |
-| OP18 Green Luffy (sim-built) | 52% | 840 | 50% | 53% |
-| Green Shanks | 44% | 840 | 45% | 43% |
-| Yellow Enel (OP05-098) | 42% | 840 | 40% | 44% |
-| OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament) | 40% | 840 | 41% | 40% |
-| OP18 PB Saint Gunko (sim-built) | 40% | 840 | 40% | 40% |
-| Blue Xebec | 37% | 840 | 36% | 38% |
-| OP18 Saint Gunko Full Knights — Paparis99 | 34% | 840 | 35% | 33% |
-| OP18 Saint Gunko 3C Yamato — Paparis99 | 34% | 840 | 33% | 35% |
-| OP18 Saint Gunko — Paparis99 (testing, Nov 6) | 33% | 840 | 34% | 31% |
-| OP18 Saint Gunko Anti-Removal Zoro — Paparis99 | 32% | 840 | 31% | 34% |
-| OP18 Spandam — saulvarela00 | 31% | 840 | 31% | 30% |
-| OP18 Saint Gunko — OrthranTCG | 28% | 840 | 29% | 26% |
-| OP18 BY Spandam (sim-built) | 24% | 840 | 24% | 25% |
-| OP18 GP Franky (sim-built) | 5% | 840 | 5% | 6% |
+| OP18 Karoo prototype — Par2Singular | 88% | 840 | 89% | 88% |
+| OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament) | 87% | 840 | 87% | 88% |
+| Blue Xebec | 84% | 840 | 85% | 84% |
+| RG Luffy & Ace | 79% | 840 | 79% | 80% |
+| OP18 RU Karoo (sim-built) | 79% | 840 | 80% | 78% |
+| RB Sabo | 76% | 840 | 76% | 76% |
+| OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament) | 74% | 840 | 72% | 76% |
+| OP18 Blue Ms. All Sunday (sim-built) | 60% | 840 | 61% | 60% |
+| OP18 Green Luffy (sim-built) | 59% | 840 | 60% | 58% |
+| RG Luffy (OP13-001) | 55% | 840 | 57% | 53% |
+| Green Shanks | 48% | 840 | 47% | 49% |
+| Yellow Enel (OP05-098) | 44% | 840 | 44% | 44% |
+| OP18 PB Saint Gunko (sim-built) | 36% | 840 | 36% | 36% |
+| OP18 Saint Gunko 3C Yamato — Paparis99 | 32% | 840 | 31% | 33% |
+| OP18 Spandam — saulvarela00 | 32% | 840 | 33% | 30% |
+| OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament) | 31% | 840 | 32% | 31% |
+| OP18 Saint Gunko — OrthranTCG | 30% | 840 | 30% | 29% |
+| OP18 Saint Gunko Full Knights — Paparis99 | 29% | 840 | 27% | 30% |
+| OP18 BY Spandam (sim-built) | 26% | 840 | 26% | 25% |
+| OP18 Saint Gunko Anti-Removal Zoro — Paparis99 | 23% | 840 | 23% | 23% |
+| OP18 Saint Gunko — Paparis99 (testing, Nov 6) | 23% | 840 | 24% | 22% |
+| OP18 GP Franky (sim-built) | 5% | 840 | 4% | 5% |
 
 ## Row deck's win% vs column deck
 
 | | OP18 Saint Gunko — Paparis99 (testing, Nov 6) | OP18 Saint Gunko Full Knights — Paparis99 | OP18 Saint Gunko Anti-Removal Zoro — Paparis99 | OP18 Saint Gunko 3C Yamato — Paparis99 | OP18 Saint Gunko — OrthranTCG | OP18 Spandam — saulvarela00 | OP18 Karoo prototype — Par2Singular | OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament) | OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament) | OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament) | OP18 Green Luffy (sim-built) | OP18 GP Franky (sim-built) | OP18 PB Saint Gunko (sim-built) | OP18 BY Spandam (sim-built) | OP18 RU Karoo (sim-built) | OP18 Blue Ms. All Sunday (sim-built) | RG Luffy (OP13-001) | Blue Xebec | Yellow Enel (OP05-098) | RG Luffy & Ace | Green Shanks | RB Sabo |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **OP18 Saint Gunko — Paparis99 (testing, Nov 6)** | — | 45% | 33% | 35% | 65% | 45% | 3% | 15% | 0% | 45% | 35% | 80% | 45% | 55% | 0% | 0% | 20% | 48% | 30% | 10% | 53% | 23% |
-| **OP18 Saint Gunko Full Knights — Paparis99** | 55% | — | 53% | 43% | 40% | 43% | 0% | 10% | 0% | 45% | 45% | 93% | 28% | 60% | 3% | 0% | 15% | 48% | 57% | 10% | 57% | 10% |
-| **OP18 Saint Gunko Anti-Removal Zoro — Paparis99** | 68% | 48% | — | 53% | 60% | 50% | 0% | 10% | 0% | 35% | 23% | 90% | 40% | 53% | 13% | 3% | 10% | 50% | 35% | 5% | 25% | 13% |
-| **OP18 Saint Gunko 3C Yamato — Paparis99** | 65% | 57% | 48% | — | 50% | 45% | 0% | 3% | 0% | 40% | 35% | 93% | 28% | 65% | 10% | 0% | 20% | 68% | 35% | 3% | 33% | 10% |
-| **OP18 Saint Gunko — OrthranTCG** | 35% | 60% | 40% | 50% | — | 50% | 0% | 5% | 0% | 23% | 20% | 80% | 38% | 60% | 3% | 0% | 8% | 40% | 25% | 5% | 33% | 10% |
-| **OP18 Spandam — saulvarela00** | 55% | 57% | 50% | 55% | 50% | — | 0% | 5% | 0% | 28% | 25% | 95% | 20% | 60% | 0% | 0% | 18% | 35% | 43% | 0% | 35% | 15% |
-| **OP18 Karoo prototype — Par2Singular** | 98% | 100% | 100% | 100% | 100% | 100% | — | 75% | 70% | 100% | 88% | 100% | 100% | 100% | 65% | 65% | 90% | 98% | 98% | 70% | 95% | 80% |
-| **OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)** | 85% | 90% | 90% | 98% | 95% | 95% | 25% | — | 45% | 90% | 83% | 98% | 93% | 95% | 43% | 30% | 63% | 85% | 85% | 13% | 85% | 43% |
-| **OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)** | 100% | 100% | 100% | 100% | 100% | 100% | 30% | 55% | — | 100% | 93% | 100% | 98% | 100% | 68% | 57% | 80% | 98% | 100% | 68% | 88% | 83% |
-| **OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)** | 55% | 55% | 65% | 60% | 78% | 73% | 0% | 10% | 0% | — | 40% | 95% | 35% | 70% | 5% | 0% | 13% | 63% | 57% | 5% | 53% | 20% |
-| **OP18 Green Luffy (sim-built)** | 65% | 55% | 78% | 65% | 80% | 75% | 13% | 18% | 8% | 60% | — | 100% | 60% | 90% | 15% | 5% | 35% | 78% | 75% | 30% | 65% | 15% |
-| **OP18 GP Franky (sim-built)** | 20% | 8% | 10% | 8% | 20% | 5% | 0% | 3% | 0% | 5% | 0% | — | 8% | 10% | 0% | 0% | 3% | 5% | 5% | 0% | 3% | 0% |
-| **OP18 PB Saint Gunko (sim-built)** | 55% | 73% | 60% | 73% | 63% | 80% | 0% | 8% | 3% | 65% | 40% | 93% | — | 65% | 8% | 0% | 20% | 40% | 38% | 3% | 48% | 15% |
-| **OP18 BY Spandam (sim-built)** | 45% | 40% | 48% | 35% | 40% | 40% | 0% | 5% | 0% | 30% | 10% | 90% | 35% | — | 3% | 0% | 18% | 25% | 20% | 5% | 18% | 5% |
-| **OP18 RU Karoo (sim-built)** | 100% | 98% | 88% | 90% | 98% | 100% | 35% | 57% | 33% | 95% | 85% | 100% | 93% | 98% | — | 48% | 73% | 98% | 95% | 55% | 90% | 68% |
-| **OP18 Blue Ms. All Sunday (sim-built)** | 100% | 100% | 98% | 100% | 100% | 100% | 35% | 70% | 43% | 100% | 95% | 100% | 100% | 100% | 53% | — | 68% | 95% | 90% | 13% | 90% | 50% |
-| **RG Luffy (OP13-001)** | 80% | 85% | 90% | 80% | 93% | 83% | 10% | 38% | 20% | 88% | 65% | 98% | 80% | 83% | 28% | 33% | — | 70% | 57% | 43% | 68% | 30% |
-| **Blue Xebec** | 53% | 53% | 50% | 33% | 60% | 65% | 3% | 15% | 3% | 38% | 23% | 95% | 60% | 75% | 3% | 5% | 30% | — | 53% | 3% | 43% | 20% |
-| **Yellow Enel (OP05-098)** | 70% | 43% | 65% | 65% | 75% | 57% | 3% | 15% | 0% | 43% | 25% | 95% | 63% | 80% | 5% | 10% | 43% | 48% | — | 8% | 53% | 15% |
-| **RG Luffy & Ace** | 90% | 90% | 95% | 98% | 95% | 100% | 30% | 88% | 33% | 95% | 70% | 100% | 98% | 95% | 45% | 88% | 57% | 98% | 93% | — | 98% | 63% |
-| **Green Shanks** | 48% | 43% | 75% | 68% | 68% | 65% | 5% | 15% | 13% | 48% | 35% | 98% | 53% | 83% | 10% | 10% | 33% | 57% | 48% | 3% | — | 45% |
-| **RB Sabo** | 78% | 90% | 88% | 90% | 90% | 85% | 20% | 57% | 18% | 80% | 85% | 100% | 85% | 95% | 33% | 50% | 70% | 80% | 85% | 38% | 55% | — |
+| **OP18 Saint Gunko — Paparis99 (testing, Nov 6)** | — | 30% | 38% | 45% | 53% | 25% | 0% | 5% | 0% | 38% | 5% | 85% | 13% | 40% | 0% | 10% | 13% | 3% | 23% | 8% | 40% | 5% |
+| **OP18 Saint Gunko Full Knights — Paparis99** | 70% | — | 55% | 53% | 45% | 38% | 0% | 18% | 0% | 45% | 20% | 88% | 28% | 40% | 0% | 3% | 15% | 5% | 33% | 10% | 35% | 3% |
+| **OP18 Saint Gunko Anti-Removal Zoro — Paparis99** | 63% | 45% | — | 50% | 48% | 30% | 0% | 5% | 0% | 35% | 3% | 88% | 30% | 35% | 0% | 3% | 8% | 0% | 30% | 0% | 13% | 5% |
+| **OP18 Saint Gunko 3C Yamato — Paparis99** | 55% | 48% | 50% | — | 53% | 68% | 5% | 3% | 0% | 53% | 23% | 85% | 33% | 60% | 8% | 10% | 20% | 3% | 35% | 5% | 48% | 13% |
+| **OP18 Saint Gunko — OrthranTCG** | 48% | 55% | 53% | 48% | — | 50% | 3% | 8% | 0% | 25% | 15% | 95% | 38% | 73% | 3% | 8% | 10% | 3% | 38% | 13% | 38% | 8% |
+| **OP18 Spandam — saulvarela00** | 75% | 63% | 70% | 33% | 50% | — | 0% | 15% | 0% | 33% | 23% | 93% | 38% | 55% | 5% | 8% | 33% | 0% | 35% | 5% | 28% | 8% |
+| **OP18 Karoo prototype — Par2Singular** | 100% | 100% | 100% | 95% | 98% | 100% | — | 75% | 68% | 100% | 95% | 100% | 100% | 100% | 57% | 83% | 93% | 63% | 98% | 57% | 93% | 85% |
+| **OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)** | 95% | 83% | 95% | 98% | 93% | 85% | 25% | — | 25% | 93% | 83% | 100% | 93% | 95% | 53% | 83% | 80% | 35% | 83% | 35% | 93% | 35% |
+| **OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)** | 100% | 100% | 100% | 100% | 100% | 100% | 33% | 75% | — | 100% | 95% | 100% | 100% | 100% | 57% | 88% | 93% | 65% | 98% | 53% | 93% | 83% |
+| **OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)** | 63% | 55% | 65% | 48% | 75% | 68% | 0% | 8% | 0% | — | 8% | 93% | 23% | 50% | 5% | 13% | 5% | 0% | 35% | 10% | 35% | 5% |
+| **OP18 Green Luffy (sim-built)** | 95% | 80% | 98% | 78% | 85% | 78% | 5% | 18% | 5% | 93% | — | 98% | 93% | 90% | 20% | 43% | 50% | 18% | 70% | 30% | 73% | 18% |
+| **OP18 GP Franky (sim-built)** | 15% | 13% | 13% | 15% | 5% | 8% | 0% | 0% | 0% | 8% | 3% | — | 10% | 5% | 0% | 0% | 0% | 0% | 3% | 0% | 0% | 0% |
+| **OP18 PB Saint Gunko (sim-built)** | 88% | 73% | 70% | 68% | 63% | 63% | 0% | 8% | 0% | 78% | 8% | 90% | — | 55% | 8% | 13% | 30% | 3% | 38% | 0% | 8% | 5% |
+| **OP18 BY Spandam (sim-built)** | 60% | 60% | 65% | 40% | 28% | 45% | 0% | 5% | 0% | 50% | 10% | 95% | 45% | — | 0% | 5% | 15% | 0% | 15% | 0% | 3% | 3% |
+| **OP18 RU Karoo (sim-built)** | 100% | 100% | 100% | 93% | 98% | 95% | 43% | 48% | 43% | 95% | 80% | 100% | 93% | 100% | — | 70% | 80% | 40% | 93% | 43% | 93% | 60% |
+| **OP18 Blue Ms. All Sunday (sim-built)** | 90% | 98% | 98% | 90% | 93% | 93% | 18% | 18% | 13% | 88% | 57% | 100% | 88% | 95% | 30% | — | 60% | 3% | 55% | 10% | 68% | 5% |
+| **RG Luffy (OP13-001)** | 88% | 85% | 93% | 80% | 90% | 68% | 8% | 20% | 8% | 95% | 50% | 100% | 70% | 85% | 20% | 40% | — | 5% | 65% | 25% | 50% | 18% |
+| **Blue Xebec** | 98% | 95% | 100% | 98% | 98% | 100% | 38% | 65% | 35% | 100% | 83% | 100% | 98% | 100% | 60% | 98% | 95% | — | 95% | 65% | 88% | 68% |
+| **Yellow Enel (OP05-098)** | 78% | 68% | 70% | 65% | 63% | 65% | 3% | 18% | 3% | 65% | 30% | 98% | 63% | 85% | 8% | 45% | 35% | 5% | — | 10% | 40% | 5% |
+| **RG Luffy & Ace** | 93% | 90% | 100% | 95% | 88% | 95% | 43% | 65% | 48% | 90% | 70% | 100% | 100% | 100% | 57% | 90% | 75% | 35% | 90% | — | 85% | 57% |
+| **Green Shanks** | 60% | 65% | 88% | 53% | 63% | 73% | 8% | 8% | 8% | 65% | 28% | 100% | 93% | 98% | 8% | 33% | 50% | 13% | 60% | 15% | — | 20% |
+| **RB Sabo** | 95% | 98% | 95% | 88% | 93% | 93% | 15% | 65% | 18% | 95% | 83% | 100% | 95% | 98% | 40% | 95% | 83% | 33% | 95% | 43% | 80% | — |

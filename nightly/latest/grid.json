@@ -29,38 +29,22 @@
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": null,
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.45,
+     "wr": 0.3,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.181,
+      0.454
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.325,
+     "wr": 0.375,
      "games": 40,
      "ci": [
-      0.201,
-      0.48
+      0.242,
+      0.53
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
      "wr": 0.45,
      "games": 40,
      "ci": [
@@ -68,20 +52,36 @@
       0.602
      ]
     },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.025,
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.525,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0.375,
+      0.671
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.25,
+     "games": 40,
+     "ci": [
+      0.142,
+      0.402
+     ]
+    },
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.15,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.071,
-      0.291
+      0.014,
+      0.165
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -93,43 +93,43 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.45,
+     "wr": 0.375,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.242,
+      0.53
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.35,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.014,
+      0.165
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.8,
+     "wr": 0.85,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.709,
+      0.929
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.45,
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.055,
+      0.261
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.55,
+     "wr": 0.4,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.263,
+      0.554
      ]
     },
     "OP18 RU Karoo (sim-built)": {
@@ -141,38 +141,6 @@
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.475,
-     "games": 40,
-     "ci": [
-      0.329,
-      0.625
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.3,
-     "games": 40,
-     "ci": [
-      0.181,
-      0.454
-     ]
-    },
-    "RG Luffy & Ace": {
      "wr": 0.1,
      "games": 40,
      "ci": [
@@ -180,20 +148,52 @@
       0.231
      ]
     },
-    "Green Shanks": {
-     "wr": 0.525,
+    "RG Luffy (OP13-001)": {
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0.375,
-      0.671
+      0.055,
+      0.261
      ]
     },
-    "RB Sabo": {
+    "Blue Xebec": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
      "wr": 0.225,
      "games": 40,
      "ci": [
       0.123,
       0.375
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.4,
+     "games": 40,
+     "ci": [
+      0.263,
+      0.554
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
      ]
     }
    }
@@ -202,6 +202,15 @@
    "deck": "OP18 Saint Gunko Full Knights — Paparis99",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.7,
+     "games": 40,
+     "ci": [
+      0.546,
+      0.819
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": null,
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
      "wr": 0.55,
      "games": 40,
      "ci": [
@@ -209,8 +218,7 @@
       0.693
      ]
     },
-    "OP18 Saint Gunko Full Knights — Paparis99": null,
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
      "wr": 0.525,
      "games": 40,
      "ci": [
@@ -218,28 +226,20 @@
       0.671
      ]
     },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.4,
+     "wr": 0.45,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.307,
+      0.602
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.425,
+     "wr": 0.375,
      "games": 40,
      "ci": [
-      0.285,
-      0.578
+      0.242,
+      0.53
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -251,11 +251,11 @@
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.1,
+     "wr": 0.175,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.087,
+      0.32
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -275,19 +275,19 @@
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.45,
+     "wr": 0.2,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.105,
+      0.348
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.925,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.801,
-      0.974
+      0.739,
+      0.945
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
@@ -299,27 +299,27 @@
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.6,
+     "wr": 0.4,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.263,
+      0.554
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
      "wr": 0,
      "games": 40,
      "ci": [
       0,
       0.088
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
      ]
     },
     "RG Luffy (OP13-001)": {
@@ -331,19 +331,19 @@
      ]
     },
     "Blue Xebec": {
-     "wr": 0.475,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.329,
-      0.625
+      0.014,
+      0.165
      ]
     },
     "Yellow Enel (OP05-098)": {
-     "wr": 0.575,
+     "wr": 0.325,
      "games": 40,
      "ci": [
-      0.422,
-      0.715
+      0.201,
+      0.48
      ]
     },
     "RG Luffy & Ace": {
@@ -355,19 +355,19 @@
      ]
     },
     "Green Shanks": {
-     "wr": 0.575,
+     "wr": 0.35,
      "games": 40,
      "ci": [
-      0.422,
-      0.715
+      0.221,
+      0.505
      ]
     },
     "RB Sabo": {
-     "wr": 0.1,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.004,
+      0.129
      ]
     }
    }
@@ -376,14 +376,31 @@
    "deck": "OP18 Saint Gunko Anti-Removal Zoro — Paparis99",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.675,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.52,
-      0.799
+      0.47,
+      0.758
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.45,
+     "games": 40,
+     "ci": [
+      0.307,
+      0.602
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": null,
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.5,
+     "games": 40,
+     "ci": [
+      0.352,
+      0.648
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
      "wr": 0.475,
      "games": 40,
      "ci": [
@@ -391,29 +408,12 @@
       0.625
      ]
     },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": null,
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.525,
-     "games": 40,
-     "ci": [
-      0.375,
-      0.671
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.6,
-     "games": 40,
-     "ci": [
-      0.446,
-      0.737
-     ]
-    },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.5,
+     "wr": 0.3,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.181,
+      0.454
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -425,11 +425,11 @@
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.1,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.014,
+      0.165
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -449,43 +449,43 @@
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.225,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0.123,
-      0.375
+      0.004,
+      0.129
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.9,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.739,
+      0.945
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.4,
+     "wr": 0.3,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.181,
+      0.454
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.525,
+     "wr": 0.35,
      "games": 40,
      "ci": [
-      0.375,
-      0.671
+      0.221,
+      0.505
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.125,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.055,
-      0.261
+      0,
+      0.088
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
@@ -497,6 +497,172 @@
      ]
     },
     "RG Luffy (OP13-001)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.3,
+     "games": 40,
+     "ci": [
+      0.181,
+      0.454
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.125,
+     "games": 40,
+     "ci": [
+      0.055,
+      0.261
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    }
+   }
+  },
+  {
+   "deck": "OP18 Saint Gunko 3C Yamato — Paparis99",
+   "vs": {
+    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.55,
+     "games": 40,
+     "ci": [
+      0.398,
+      0.693
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.475,
+     "games": 40,
+     "ci": [
+      0.329,
+      0.625
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 0.5,
+     "games": 40,
+     "ci": [
+      0.352,
+      0.648
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": null,
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.525,
+     "games": 40,
+     "ci": [
+      0.375,
+      0.671
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.675,
+     "games": 40,
+     "ci": [
+      0.52,
+      0.799
+     ]
+    },
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.525,
+     "games": 40,
+     "ci": [
+      0.375,
+      0.671
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.225,
+     "games": 40,
+     "ci": [
+      0.123,
+      0.375
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 0.85,
+     "games": 40,
+     "ci": [
+      0.709,
+      0.929
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.325,
+     "games": 40,
+     "ci": [
+      0.201,
+      0.48
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
      "wr": 0.1,
      "games": 40,
      "ci": [
@@ -504,12 +670,20 @@
       0.231
      ]
     },
-    "Blue Xebec": {
-     "wr": 0.5,
+    "RG Luffy (OP13-001)": {
+     "wr": 0.2,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.105,
+      0.348
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
      ]
     },
     "Yellow Enel (OP05-098)": {
@@ -529,11 +703,11 @@
      ]
     },
     "Green Shanks": {
-     "wr": 0.25,
+     "wr": 0.475,
      "games": 40,
      "ci": [
-      0.142,
-      0.402
+      0.329,
+      0.625
      ]
     },
     "RB Sabo": {
@@ -547,25 +721,9 @@
    }
   },
   {
-   "deck": "OP18 Saint Gunko 3C Yamato — Paparis99",
+   "deck": "OP18 Saint Gunko — OrthranTCG",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
      "wr": 0.475,
      "games": 40,
      "ci": [
@@ -573,186 +731,28 @@
       0.625
      ]
     },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": null,
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.5,
-     "games": 40,
-     "ci": [
-      0.352,
-      0.648
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 0.45,
-     "games": 40,
-     "ci": [
-      0.307,
-      0.602
-     ]
-    },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.4,
-     "games": 40,
-     "ci": [
-      0.263,
-      0.554
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.925,
-     "games": 40,
-     "ci": [
-      0.801,
-      0.974
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.275,
-     "games": 40,
-     "ci": [
-      0.161,
-      0.428
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.1,
-     "games": 40,
-     "ci": [
-      0.04,
-      0.231
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.675,
-     "games": 40,
-     "ci": [
-      0.52,
-      0.799
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.325,
-     "games": 40,
-     "ci": [
-      0.201,
-      0.48
-     ]
-    },
-    "RB Sabo": {
-     "wr": 0.1,
-     "games": 40,
-     "ci": [
-      0.04,
-      0.231
-     ]
-    }
-   }
-  },
-  {
-   "deck": "OP18 Saint Gunko — OrthranTCG",
-   "vs": {
-    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.6,
+     "wr": 0.55,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.398,
+      0.693
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.4,
+     "wr": 0.525,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.375,
+      0.671
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.5,
+     "wr": 0.475,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.329,
+      0.625
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": null,
@@ -765,19 +765,19 @@
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0,
-      0.088
+      0.004,
+      0.129
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.05,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.014,
-      0.165
+      0.026,
+      0.199
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -789,27 +789,27 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.225,
+     "wr": 0.25,
      "games": 40,
      "ci": [
-      0.123,
-      0.375
+      0.142,
+      0.402
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.2,
+     "wr": 0.15,
      "games": 40,
      "ci": [
-      0.105,
-      0.348
+      0.071,
+      0.291
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.8,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.835,
+      0.986
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
@@ -821,11 +821,11 @@
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.6,
+     "wr": 0.725,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.572,
+      0.839
      ]
     },
     "OP18 RU Karoo (sim-built)": {
@@ -837,14 +837,6 @@
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "RG Luffy (OP13-001)": {
      "wr": 0.075,
      "games": 40,
      "ci": [
@@ -852,44 +844,52 @@
       0.199
      ]
     },
-    "Blue Xebec": {
-     "wr": 0.4,
-     "games": 40,
-     "ci": [
-      0.263,
-      0.554
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.25,
-     "games": 40,
-     "ci": [
-      0.142,
-      0.402
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.325,
-     "games": 40,
-     "ci": [
-      0.201,
-      0.48
-     ]
-    },
-    "RB Sabo": {
+    "RG Luffy (OP13-001)": {
      "wr": 0.1,
      "games": 40,
      "ci": [
       0.04,
       0.231
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.375,
+     "games": 40,
+     "ci": [
+      0.242,
+      0.53
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.125,
+     "games": 40,
+     "ci": [
+      0.055,
+      0.261
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.375,
+     "games": 40,
+     "ci": [
+      0.242,
+      0.53
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
      ]
     }
    }
@@ -898,35 +898,35 @@
    "deck": "OP18 Spandam — saulvarela00",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.55,
+     "wr": 0.75,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.598,
+      0.858
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.575,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.422,
-      0.715
+      0.47,
+      0.758
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.5,
+     "wr": 0.7,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.546,
+      0.819
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.55,
+     "wr": 0.325,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.201,
+      0.48
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
@@ -947,11 +947,11 @@
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.05,
+     "wr": 0.15,
      "games": 40,
      "ci": [
-      0.014,
-      0.165
+      0.071,
+      0.291
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -963,6 +963,94 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.325,
+     "games": 40,
+     "ci": [
+      0.201,
+      0.48
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.225,
+     "games": 40,
+     "ci": [
+      0.123,
+      0.375
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.375,
+     "games": 40,
+     "ci": [
+      0.242,
+      0.53
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.55,
+     "games": 40,
+     "ci": [
+      0.398,
+      0.693
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.325,
+     "games": 40,
+     "ci": [
+      0.201,
+      0.48
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.35,
+     "games": 40,
+     "ci": [
+      0.221,
+      0.505
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    },
+    "Green Shanks": {
      "wr": 0.275,
      "games": 40,
      "ci": [
@@ -970,100 +1058,12 @@
       0.428
      ]
     },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.25,
-     "games": 40,
-     "ci": [
-      0.142,
-      0.402
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.6,
-     "games": 40,
-     "ci": [
-      0.446,
-      0.737
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.175,
-     "games": 40,
-     "ci": [
-      0.087,
-      0.32
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
     "RB Sabo": {
-     "wr": 0.15,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.071,
-      0.291
+      0.026,
+      0.199
      ]
     }
    }
@@ -1072,11 +1072,11 @@
    "deck": "OP18 Karoo prototype — Par2Singular",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.975,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
@@ -1096,19 +1096,19 @@
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 1,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.835,
+      0.986
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 1,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.871,
+      0.996
      ]
     },
     "OP18 Spandam — saulvarela00": {
@@ -1129,11 +1129,11 @@
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.7,
+     "wr": 0.675,
      "games": 40,
      "ci": [
-      0.546,
-      0.819
+      0.52,
+      0.799
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
@@ -1145,11 +1145,11 @@
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.875,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.739,
-      0.945
+      0.835,
+      0.986
      ]
     },
     "OP18 GP Franky (sim-built)": {
@@ -1177,35 +1177,35 @@
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.65,
+     "wr": 0.575,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.422,
+      0.715
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.65,
+     "wr": 0.825,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.68,
+      0.913
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.9,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.801,
+      0.974
      ]
     },
     "Blue Xebec": {
-     "wr": 0.975,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.47,
+      0.758
      ]
     },
     "Yellow Enel (OP05-098)": {
@@ -1217,27 +1217,27 @@
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.7,
+     "wr": 0.575,
      "games": 40,
      "ci": [
-      0.546,
-      0.819
+      0.422,
+      0.715
      ]
     },
     "Green Shanks": {
-     "wr": 0.95,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.801,
+      0.974
      ]
     },
     "RB Sabo": {
-     "wr": 0.8,
+     "wr": 0.85,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.709,
+      0.929
      ]
     }
    }
@@ -1246,27 +1246,27 @@
    "deck": "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.85,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.835,
+      0.986
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.9,
+     "wr": 0.825,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.68,
+      0.913
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.9,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.835,
+      0.986
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
@@ -1278,19 +1278,19 @@
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.95,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.801,
+      0.974
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.95,
+     "wr": 0.85,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.709,
+      0.929
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -1303,19 +1303,19 @@
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": null,
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.45,
+     "wr": 0.25,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.142,
+      0.402
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.9,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.801,
+      0.974
      ]
     },
     "OP18 Green Luffy (sim-built)": {
@@ -1327,11 +1327,11 @@
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.975,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
@@ -1351,67 +1351,67 @@
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.425,
+     "wr": 0.525,
      "games": 40,
      "ci": [
-      0.285,
-      0.578
+      0.375,
+      0.671
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.3,
+     "wr": 0.825,
      "games": 40,
      "ci": [
-      0.181,
-      0.454
+      0.68,
+      0.913
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.625,
+     "wr": 0.8,
      "games": 40,
      "ci": [
-      0.47,
-      0.758
+      0.652,
+      0.895
      ]
     },
     "Blue Xebec": {
-     "wr": 0.85,
+     "wr": 0.35,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.221,
+      0.505
      ]
     },
     "Yellow Enel (OP05-098)": {
-     "wr": 0.85,
+     "wr": 0.825,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.68,
+      0.913
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.125,
+     "wr": 0.35,
      "games": 40,
      "ci": [
-      0.055,
-      0.261
+      0.221,
+      0.505
      ]
     },
     "Green Shanks": {
-     "wr": 0.85,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.801,
+      0.974
      ]
     },
     "RB Sabo": {
-     "wr": 0.425,
+     "wr": 0.35,
      "games": 40,
      "ci": [
-      0.285,
-      0.578
+      0.221,
+      0.505
      ]
     }
    }
@@ -1468,19 +1468,19 @@
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.3,
+     "wr": 0.325,
      "games": 40,
      "ci": [
-      0.181,
-      0.454
+      0.201,
+      0.48
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.55,
+     "wr": 0.75,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.598,
+      0.858
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": null,
@@ -1493,11 +1493,11 @@
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.925,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.801,
-      0.974
+      0.835,
+      0.986
      ]
     },
     "OP18 GP Franky (sim-built)": {
@@ -1509,11 +1509,11 @@
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.975,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
     "OP18 BY Spandam (sim-built)": {
@@ -1525,14 +1525,6 @@
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.675,
-     "games": 40,
-     "ci": [
-      0.52,
-      0.799
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
      "wr": 0.575,
      "games": 40,
      "ci": [
@@ -1540,15 +1532,31 @@
       0.715
      ]
     },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.8,
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.739,
+      0.945
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
      ]
     },
     "Blue Xebec": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
      "wr": 0.975,
      "games": 40,
      "ci": [
@@ -1556,28 +1564,20 @@
       0.996
      ]
     },
-    "Yellow Enel (OP05-098)": {
-     "wr": 1,
-     "games": 40,
-     "ci": [
-      0.912,
-      1
-     ]
-    },
     "RG Luffy & Ace": {
-     "wr": 0.675,
+     "wr": 0.525,
      "games": 40,
      "ci": [
-      0.52,
-      0.799
+      0.375,
+      0.671
      ]
     },
     "Green Shanks": {
-     "wr": 0.875,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.739,
-      0.945
+      0.801,
+      0.974
      ]
     },
     "RB Sabo": {
@@ -1594,11 +1594,11 @@
    "deck": "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.55,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.47,
+      0.758
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
@@ -1618,27 +1618,27 @@
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.6,
+     "wr": 0.475,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.329,
+      0.625
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.775,
+     "wr": 0.75,
      "games": 40,
      "ci": [
-      0.625,
-      0.877
+      0.598,
+      0.858
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.725,
+     "wr": 0.675,
      "games": 40,
      "ci": [
-      0.572,
-      0.839
+      0.52,
+      0.799
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -1650,11 +1650,11 @@
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.1,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.026,
+      0.199
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -1667,35 +1667,35 @@
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": null,
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.4,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.026,
+      0.199
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.95,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.801,
+      0.974
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.35,
+     "wr": 0.225,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.123,
+      0.375
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.7,
+     "wr": 0.5,
      "games": 40,
      "ci": [
-      0.546,
-      0.819
+      0.352,
+      0.648
      ]
     },
     "OP18 RU Karoo (sim-built)": {
@@ -1707,14 +1707,6 @@
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "RG Luffy (OP13-001)": {
      "wr": 0.125,
      "games": 40,
      "ci": [
@@ -1722,23 +1714,7 @@
       0.261
      ]
     },
-    "Blue Xebec": {
-     "wr": 0.625,
-     "games": 40,
-     "ci": [
-      0.47,
-      0.758
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
-    "RG Luffy & Ace": {
+    "RG Luffy (OP13-001)": {
      "wr": 0.05,
      "games": 40,
      "ci": [
@@ -1746,20 +1722,44 @@
       0.165
      ]
     },
-    "Green Shanks": {
-     "wr": 0.525,
+    "Blue Xebec": {
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.375,
-      0.671
+      0,
+      0.088
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.35,
+     "games": 40,
+     "ci": [
+      0.221,
+      0.505
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.1,
+     "games": 40,
+     "ci": [
+      0.04,
+      0.231
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.35,
+     "games": 40,
+     "ci": [
+      0.221,
+      0.505
      ]
     },
     "RB Sabo": {
-     "wr": 0.2,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.105,
-      0.348
+      0.014,
+      0.165
      ]
     }
    }
@@ -1768,38 +1768,14 @@
    "deck": "OP18 Green Luffy (sim-built)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.65,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.835,
+      0.986
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.55,
-     "games": 40,
-     "ci": [
-      0.398,
-      0.693
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.775,
-     "games": 40,
-     "ci": [
-      0.625,
-      0.877
-     ]
-    },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
      "wr": 0.8,
      "games": 40,
      "ci": [
@@ -1807,20 +1783,44 @@
       0.895
      ]
     },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 0.75,
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.598,
-      0.858
+      0.871,
+      0.996
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.775,
+     "games": 40,
+     "ci": [
+      0.625,
+      0.877
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.85,
+     "games": 40,
+     "ci": [
+      0.709,
+      0.929
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.775,
+     "games": 40,
+     "ci": [
+      0.625,
+      0.877
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.125,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.055,
-      0.261
+      0.014,
+      0.165
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
@@ -1832,36 +1832,36 @@
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.075,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.026,
-      0.199
+      0.014,
+      0.165
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.6,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.801,
+      0.974
      ]
     },
     "OP18 Green Luffy (sim-built)": null,
     "OP18 GP Franky (sim-built)": {
-     "wr": 1,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.871,
+      0.996
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.6,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.801,
+      0.974
      ]
     },
     "OP18 BY Spandam (sim-built)": {
@@ -1873,43 +1873,43 @@
      ]
     },
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.15,
+     "wr": 0.2,
      "games": 40,
      "ci": [
-      0.071,
-      0.291
+      0.105,
+      0.348
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.05,
+     "wr": 0.425,
      "games": 40,
      "ci": [
-      0.014,
-      0.165
+      0.285,
+      0.578
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.35,
+     "wr": 0.5,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.352,
+      0.648
      ]
     },
     "Blue Xebec": {
-     "wr": 0.775,
+     "wr": 0.175,
      "games": 40,
      "ci": [
-      0.625,
-      0.877
+      0.087,
+      0.32
      ]
     },
     "Yellow Enel (OP05-098)": {
-     "wr": 0.75,
+     "wr": 0.7,
      "games": 40,
      "ci": [
-      0.598,
-      0.858
+      0.546,
+      0.819
      ]
     },
     "RG Luffy & Ace": {
@@ -1921,19 +1921,19 @@
      ]
     },
     "Green Shanks": {
-     "wr": 0.65,
+     "wr": 0.725,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.572,
+      0.839
      ]
     },
     "RB Sabo": {
-     "wr": 0.15,
+     "wr": 0.175,
      "games": 40,
      "ci": [
-      0.071,
-      0.291
+      0.087,
+      0.32
      ]
     }
    }
@@ -1942,51 +1942,51 @@
    "deck": "OP18 GP Franky (sim-built)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.2,
+     "wr": 0.15,
      "games": 40,
      "ci": [
-      0.105,
-      0.348
+      0.071,
+      0.291
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.075,
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0.026,
-      0.199
+      0.055,
+      0.261
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.1,
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.055,
+      0.261
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.075,
+     "wr": 0.15,
      "games": 40,
      "ci": [
-      0.026,
-      0.199
+      0.071,
+      0.291
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
      "wr": 0.05,
      "games": 40,
      "ci": [
       0.014,
       0.165
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -1998,11 +1998,11 @@
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.025,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0,
+      0.088
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -2014,23 +2014,6 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "OP18 GP Franky (sim-built)": null,
-    "OP18 PB Saint Gunko (sim-built)": {
      "wr": 0.075,
      "games": 40,
      "ci": [
@@ -2038,12 +2021,29 @@
       0.199
      ]
     },
-    "OP18 BY Spandam (sim-built)": {
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "OP18 GP Franky (sim-built)": null,
+    "OP18 PB Saint Gunko (sim-built)": {
      "wr": 0.1,
      "games": 40,
      "ci": [
       0.04,
       0.231
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
      ]
     },
     "OP18 RU Karoo (sim-built)": {
@@ -2063,27 +2063,27 @@
      ]
     },
     "RG Luffy (OP13-001)": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0,
+     "games": 40,
+     "ci": [
+      0,
+      0.088
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
      "wr": 0.025,
      "games": 40,
      "ci": [
       0.004,
       0.129
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
      ]
     },
     "RG Luffy & Ace": {
@@ -2095,11 +2095,11 @@
      ]
     },
     "Green Shanks": {
-     "wr": 0.025,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0,
+      0.088
      ]
     },
     "RB Sabo": {
@@ -2116,11 +2116,11 @@
    "deck": "OP18 PB Saint Gunko (sim-built)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.55,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.739,
+      0.945
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
@@ -2132,19 +2132,19 @@
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.6,
+     "wr": 0.7,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.546,
+      0.819
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.725,
+     "wr": 0.675,
      "games": 40,
      "ci": [
-      0.572,
-      0.839
+      0.52,
+      0.799
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
@@ -2156,11 +2156,11 @@
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.8,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.47,
+      0.758
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -2180,44 +2180,44 @@
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.025,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0,
+      0.088
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.65,
+     "wr": 0.775,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.625,
+      0.877
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.4,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.026,
+      0.199
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.925,
+     "wr": 0.9,
      "games": 40,
      "ci": [
-      0.801,
-      0.974
+      0.769,
+      0.96
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": null,
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.65,
+     "wr": 0.55,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.398,
+      0.693
      ]
     },
     "OP18 RU Karoo (sim-built)": {
@@ -2229,27 +2229,27 @@
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0,
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0,
-      0.088
+      0.055,
+      0.261
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.2,
+     "wr": 0.3,
      "games": 40,
      "ci": [
-      0.105,
-      0.348
+      0.181,
+      0.454
      ]
     },
     "Blue Xebec": {
-     "wr": 0.4,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0.263,
-      0.554
+      0.004,
+      0.129
      ]
     },
     "Yellow Enel (OP05-098)": {
@@ -2261,27 +2261,27 @@
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.025,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0,
+      0.088
      ]
     },
     "Green Shanks": {
-     "wr": 0.475,
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.329,
-      0.625
+      0.026,
+      0.199
      ]
     },
     "RB Sabo": {
-     "wr": 0.15,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.071,
-      0.291
+      0.014,
+      0.165
      ]
     }
    }
@@ -2290,51 +2290,51 @@
    "deck": "OP18 BY Spandam (sim-built)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.4,
+     "games": 40,
+     "ci": [
+      0.263,
+      0.554
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.275,
+     "games": 40,
+     "ci": [
+      0.161,
+      0.428
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
      "wr": 0.45,
      "games": 40,
      "ci": [
       0.307,
       0.602
-     ]
-    },
-    "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.4,
-     "games": 40,
-     "ci": [
-      0.263,
-      0.554
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.475,
-     "games": 40,
-     "ci": [
-      0.329,
-      0.625
-     ]
-    },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.35,
-     "games": 40,
-     "ci": [
-      0.221,
-      0.505
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.4,
-     "games": 40,
-     "ci": [
-      0.263,
-      0.554
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 0.4,
-     "games": 40,
-     "ci": [
-      0.263,
-      0.554
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
@@ -2362,11 +2362,11 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.3,
+     "wr": 0.5,
      "games": 40,
      "ci": [
-      0.181,
-      0.454
+      0.352,
+      0.648
      ]
     },
     "OP18 Green Luffy (sim-built)": {
@@ -2378,31 +2378,23 @@
      ]
     },
     "OP18 GP Franky (sim-built)": {
-     "wr": 0.9,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.835,
+      0.986
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.35,
+     "wr": 0.45,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.307,
+      0.602
      ]
     },
     "OP18 BY Spandam (sim-built)": null,
     "OP18 RU Karoo (sim-built)": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
      "wr": 0,
      "games": 40,
      "ci": [
@@ -2410,52 +2402,60 @@
       0.088
      ]
     },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.175,
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.087,
-      0.32
+      0.014,
+      0.165
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.15,
+     "games": 40,
+     "ci": [
+      0.071,
+      0.291
      ]
     },
     "Blue Xebec": {
-     "wr": 0.25,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.142,
-      0.402
+      0,
+      0.088
      ]
     },
     "Yellow Enel (OP05-098)": {
-     "wr": 0.2,
+     "wr": 0.15,
      "games": 40,
      "ci": [
-      0.105,
-      0.348
+      0.071,
+      0.291
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.05,
+     "wr": 0,
      "games": 40,
      "ci": [
-      0.014,
-      0.165
+      0,
+      0.088
      ]
     },
     "Green Shanks": {
-     "wr": 0.175,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0.087,
-      0.32
+      0.004,
+      0.129
      ]
     },
     "RB Sabo": {
-     "wr": 0.05,
+     "wr": 0.025,
      "games": 40,
      "ci": [
-      0.014,
-      0.165
+      0.004,
+      0.129
      ]
     }
    }
@@ -2472,27 +2472,27 @@
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.975,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.875,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.739,
-      0.945
+      0.912,
+      1
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.9,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.801,
+      0.974
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
@@ -2504,35 +2504,35 @@
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 1,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.835,
+      0.986
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.35,
+     "wr": 0.425,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.285,
+      0.578
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.575,
+     "wr": 0.475,
      "games": 40,
      "ci": [
-      0.422,
-      0.715
+      0.329,
+      0.625
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.325,
+     "wr": 0.425,
      "games": 40,
      "ci": [
-      0.201,
-      0.48
+      0.285,
+      0.578
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
@@ -2544,11 +2544,11 @@
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.85,
+     "wr": 0.8,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.652,
+      0.895
      ]
     },
     "OP18 GP Franky (sim-built)": {
@@ -2568,68 +2568,68 @@
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 0.975,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
     "OP18 RU Karoo (sim-built)": null,
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.475,
+     "wr": 0.7,
      "games": 40,
      "ci": [
-      0.329,
-      0.625
+      0.546,
+      0.819
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.725,
+     "wr": 0.8,
      "games": 40,
      "ci": [
-      0.572,
-      0.839
+      0.652,
+      0.895
      ]
     },
     "Blue Xebec": {
-     "wr": 0.975,
+     "wr": 0.4,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.263,
+      0.554
      ]
     },
     "Yellow Enel (OP05-098)": {
-     "wr": 0.95,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.801,
+      0.974
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.55,
+     "wr": 0.425,
      "games": 40,
      "ci": [
-      0.398,
-      0.693
+      0.285,
+      0.578
      ]
     },
     "Green Shanks": {
-     "wr": 0.9,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.801,
+      0.974
      ]
     },
     "RB Sabo": {
-     "wr": 0.675,
+     "wr": 0.6,
      "games": 40,
      "ci": [
-      0.52,
-      0.799
+      0.446,
+      0.737
      ]
     }
    }
@@ -2638,19 +2638,19 @@
    "deck": "OP18 Blue Ms. All Sunday (sim-built)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 1,
+     "wr": 0.9,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.769,
+      0.96
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 1,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.871,
+      0.996
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
@@ -2662,67 +2662,67 @@
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 1,
+     "wr": 0.9,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.769,
+      0.96
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 1,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.801,
+      0.974
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 1,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.801,
+      0.974
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.35,
+     "wr": 0.175,
      "games": 40,
      "ci": [
-      0.221,
-      0.505
+      0.087,
+      0.32
      ]
     },
     "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.7,
+     "wr": 0.175,
      "games": 40,
      "ci": [
-      0.546,
-      0.819
+      0.087,
+      0.32
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.425,
+     "wr": 0.125,
      "games": 40,
      "ci": [
-      0.285,
-      0.578
+      0.055,
+      0.261
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 1,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.739,
+      0.945
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.95,
+     "wr": 0.575,
      "games": 40,
      "ci": [
-      0.835,
-      0.986
+      0.422,
+      0.715
      ]
     },
     "OP18 GP Franky (sim-built)": {
@@ -2734,39 +2734,14 @@
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 1,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.912,
-      1
+      0.739,
+      0.945
      ]
     },
     "OP18 BY Spandam (sim-built)": {
-     "wr": 1,
-     "games": 40,
-     "ci": [
-      0.912,
-      1
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.525,
-     "games": 40,
-     "ci": [
-      0.375,
-      0.671
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": null,
-    "RG Luffy (OP13-001)": {
-     "wr": 0.675,
-     "games": 40,
-     "ci": [
-      0.52,
-      0.799
-     ]
-    },
-    "Blue Xebec": {
      "wr": 0.95,
      "games": 40,
      "ci": [
@@ -2774,36 +2749,61 @@
       0.986
      ]
     },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.9,
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.3,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.181,
+      0.454
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": null,
+    "RG Luffy (OP13-001)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.55,
+     "games": 40,
+     "ci": [
+      0.398,
+      0.693
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.125,
+     "wr": 0.1,
      "games": 40,
      "ci": [
-      0.055,
-      0.261
+      0.04,
+      0.231
      ]
     },
     "Green Shanks": {
-     "wr": 0.9,
+     "wr": 0.675,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.52,
+      0.799
      ]
     },
     "RB Sabo": {
-     "wr": 0.5,
+     "wr": 0.05,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.014,
+      0.165
      ]
     }
    }
@@ -2812,11 +2812,11 @@
    "deck": "RG Luffy (OP13-001)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.8,
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.739,
+      0.945
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
@@ -2828,11 +2828,11 @@
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.9,
+     "wr": 0.925,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.801,
+      0.974
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
@@ -2844,127 +2844,14 @@
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.925,
+     "wr": 0.9,
      "games": 40,
      "ci": [
-      0.801,
-      0.974
+      0.769,
+      0.96
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.825,
-     "games": 40,
-     "ci": [
-      0.68,
-      0.913
-     ]
-    },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.1,
-     "games": 40,
-     "ci": [
-      0.04,
-      0.231
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.375,
-     "games": 40,
-     "ci": [
-      0.242,
-      0.53
-     ]
-    },
-    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.875,
-     "games": 40,
-     "ci": [
-      0.739,
-      0.945
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.975,
-     "games": 40,
-     "ci": [
-      0.871,
-      0.996
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.8,
-     "games": 40,
-     "ci": [
-      0.652,
-      0.895
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.825,
-     "games": 40,
-     "ci": [
-      0.68,
-      0.913
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.275,
-     "games": 40,
-     "ci": [
-      0.161,
-      0.428
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.325,
-     "games": 40,
-     "ci": [
-      0.201,
-      0.48
-     ]
-    },
-    "RG Luffy (OP13-001)": null,
-    "Blue Xebec": {
-     "wr": 0.7,
-     "games": 40,
-     "ci": [
-      0.546,
-      0.819
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "Green Shanks": {
      "wr": 0.675,
      "games": 40,
      "ci": [
@@ -2972,12 +2859,125 @@
       0.799
      ]
     },
-    "RB Sabo": {
-     "wr": 0.3,
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.075,
      "games": 40,
      "ci": [
-      0.181,
-      0.454
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.2,
+     "games": 40,
+     "ci": [
+      0.105,
+      0.348
+     ]
+    },
+    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.95,
+     "games": 40,
+     "ci": [
+      0.835,
+      0.986
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.5,
+     "games": 40,
+     "ci": [
+      0.352,
+      0.648
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.7,
+     "games": 40,
+     "ci": [
+      0.546,
+      0.819
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.85,
+     "games": 40,
+     "ci": [
+      0.709,
+      0.929
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.2,
+     "games": 40,
+     "ci": [
+      0.105,
+      0.348
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.4,
+     "games": 40,
+     "ci": [
+      0.263,
+      0.554
+     ]
+    },
+    "RG Luffy (OP13-001)": null,
+    "Blue Xebec": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.25,
+     "games": 40,
+     "ci": [
+      0.142,
+      0.402
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.5,
+     "games": 40,
+     "ci": [
+      0.352,
+      0.648
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.175,
+     "games": 40,
+     "ci": [
+      0.087,
+      0.32
      ]
     }
    }
@@ -2986,78 +2986,54 @@
    "deck": "Blue Xebec",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.525,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.375,
-      0.671
+      0.871,
+      0.996
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.525,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.375,
-      0.671
+      0.835,
+      0.986
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.5,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.912,
+      1
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.325,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.201,
-      0.48
+      0.871,
+      0.996
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.6,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.446,
-      0.737
+      0.871,
+      0.996
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.65,
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.495,
-      0.779
+      0.912,
+      1
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.15,
-     "games": 40,
-     "ci": [
-      0.071,
-      0.291
-     ]
-    },
-    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
      "wr": 0.375,
      "games": 40,
      "ci": [
@@ -3065,117 +3041,7 @@
       0.53
      ]
     },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.225,
-     "games": 40,
-     "ci": [
-      0.123,
-      0.375
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.6,
-     "games": 40,
-     "ci": [
-      0.446,
-      0.737
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.75,
-     "games": 40,
-     "ci": [
-      0.598,
-      0.858
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.3,
-     "games": 40,
-     "ci": [
-      0.181,
-      0.454
-     ]
-    },
-    "Blue Xebec": null,
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.525,
-     "games": 40,
-     "ci": [
-      0.375,
-      0.671
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "RB Sabo": {
-     "wr": 0.2,
-     "games": 40,
-     "ci": [
-      0.105,
-      0.348
-     ]
-    }
-   }
-  },
-  {
-   "deck": "Yellow Enel (OP05-098)",
-   "vs": {
-    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.7,
-     "games": 40,
-     "ci": [
-      0.546,
-      0.819
-     ]
-    },
-    "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
      "wr": 0.65,
      "games": 40,
      "ci": [
@@ -3183,411 +3049,7 @@
       0.779
      ]
     },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.75,
-     "games": 40,
-     "ci": [
-      0.598,
-      0.858
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.025,
-     "games": 40,
-     "ci": [
-      0.004,
-      0.129
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.15,
-     "games": 40,
-     "ci": [
-      0.071,
-      0.291
-     ]
-    },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0,
-     "games": 40,
-     "ci": [
-      0,
-      0.088
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.25,
-     "games": 40,
-     "ci": [
-      0.142,
-      0.402
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.625,
-     "games": 40,
-     "ci": [
-      0.47,
-      0.758
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.8,
-     "games": 40,
-     "ci": [
-      0.652,
-      0.895
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.1,
-     "games": 40,
-     "ci": [
-      0.04,
-      0.231
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.475,
-     "games": 40,
-     "ci": [
-      0.329,
-      0.625
-     ]
-    },
-    "Yellow Enel (OP05-098)": null,
-    "RG Luffy & Ace": {
-     "wr": 0.075,
-     "games": 40,
-     "ci": [
-      0.026,
-      0.199
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.525,
-     "games": 40,
-     "ci": [
-      0.375,
-      0.671
-     ]
-    },
-    "RB Sabo": {
-     "wr": 0.15,
-     "games": 40,
-     "ci": [
-      0.071,
-      0.291
-     ]
-    }
-   }
-  },
-  {
-   "deck": "RG Luffy & Ace",
-   "vs": {
-    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.9,
-     "games": 40,
-     "ci": [
-      0.769,
-      0.96
-     ]
-    },
-    "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.9,
-     "games": 40,
-     "ci": [
-      0.769,
-      0.96
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.975,
-     "games": 40,
-     "ci": [
-      0.871,
-      0.996
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 1,
-     "games": 40,
-     "ci": [
-      0.912,
-      1
-     ]
-    },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.3,
-     "games": 40,
-     "ci": [
-      0.181,
-      0.454
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.875,
-     "games": 40,
-     "ci": [
-      0.739,
-      0.945
-     ]
-    },
-    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.325,
-     "games": 40,
-     "ci": [
-      0.201,
-      0.48
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
-     "wr": 0.7,
-     "games": 40,
-     "ci": [
-      0.546,
-      0.819
-     ]
-    },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 1,
-     "games": 40,
-     "ci": [
-      0.912,
-      1
-     ]
-    },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.975,
-     "games": 40,
-     "ci": [
-      0.871,
-      0.996
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
-     "wr": 0.95,
-     "games": 40,
-     "ci": [
-      0.835,
-      0.986
-     ]
-    },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.45,
-     "games": 40,
-     "ci": [
-      0.307,
-      0.602
-     ]
-    },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.875,
-     "games": 40,
-     "ci": [
-      0.739,
-      0.945
-     ]
-    },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
-    "Blue Xebec": {
-     "wr": 0.975,
-     "games": 40,
-     "ci": [
-      0.871,
-      0.996
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.925,
-     "games": 40,
-     "ci": [
-      0.801,
-      0.974
-     ]
-    },
-    "RG Luffy & Ace": null,
-    "Green Shanks": {
-     "wr": 0.975,
-     "games": 40,
-     "ci": [
-      0.871,
-      0.996
-     ]
-    },
-    "RB Sabo": {
-     "wr": 0.625,
-     "games": 40,
-     "ci": [
-      0.47,
-      0.758
-     ]
-    }
-   }
-  },
-  {
-   "deck": "Green Shanks",
-   "vs": {
-    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
-     "wr": 0.475,
-     "games": 40,
-     "ci": [
-      0.329,
-      0.625
-     ]
-    },
-    "OP18 Saint Gunko Full Knights — Paparis99": {
-     "wr": 0.425,
-     "games": 40,
-     "ci": [
-      0.285,
-      0.578
-     ]
-    },
-    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
-     "wr": 0.75,
-     "games": 40,
-     "ci": [
-      0.598,
-      0.858
-     ]
-    },
-    "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.675,
-     "games": 40,
-     "ci": [
-      0.52,
-      0.799
-     ]
-    },
-    "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.675,
-     "games": 40,
-     "ci": [
-      0.52,
-      0.799
-     ]
-    },
-    "OP18 Spandam — saulvarela00": {
-     "wr": 0.65,
-     "games": 40,
-     "ci": [
-      0.495,
-      0.779
-     ]
-    },
-    "OP18 Karoo prototype — Par2Singular": {
-     "wr": 0.05,
-     "games": 40,
-     "ci": [
-      0.014,
-      0.165
-     ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.15,
-     "games": 40,
-     "ci": [
-      0.071,
-      0.291
-     ]
-    },
-    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
-     "wr": 0.125,
-     "games": 40,
-     "ci": [
-      0.055,
-      0.261
-     ]
-    },
-    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.475,
-     "games": 40,
-     "ci": [
-      0.329,
-      0.625
-     ]
-    },
-    "OP18 Green Luffy (sim-built)": {
      "wr": 0.35,
      "games": 40,
      "ci": [
@@ -3595,23 +3057,15 @@
       0.505
      ]
     },
-    "OP18 GP Franky (sim-built)": {
-     "wr": 0.975,
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.871,
-      0.996
+      0.912,
+      1
      ]
     },
-    "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.525,
-     "games": 40,
-     "ci": [
-      0.375,
-      0.671
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
+    "OP18 Green Luffy (sim-built)": {
      "wr": 0.825,
      "games": 40,
      "ci": [
@@ -3619,67 +3073,91 @@
       0.913
      ]
     },
-    "OP18 RU Karoo (sim-built)": {
-     "wr": 0.1,
+    "OP18 GP Franky (sim-built)": {
+     "wr": 1,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.912,
+      1
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.975,
+     "games": 40,
+     "ci": [
+      0.871,
+      0.996
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
      ]
     },
     "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.1,
+     "wr": 0.975,
      "games": 40,
      "ci": [
-      0.04,
-      0.231
+      0.871,
+      0.996
      ]
     },
     "RG Luffy (OP13-001)": {
-     "wr": 0.325,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.201,
-      0.48
+      0.835,
+      0.986
      ]
     },
-    "Blue Xebec": {
-     "wr": 0.575,
-     "games": 40,
-     "ci": [
-      0.422,
-      0.715
-     ]
-    },
+    "Blue Xebec": null,
     "Yellow Enel (OP05-098)": {
-     "wr": 0.475,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.329,
-      0.625
+      0.835,
+      0.986
      ]
     },
     "RG Luffy & Ace": {
-     "wr": 0.025,
+     "wr": 0.65,
      "games": 40,
      "ci": [
-      0.004,
-      0.129
+      0.495,
+      0.779
      ]
     },
-    "Green Shanks": null,
-    "RB Sabo": {
-     "wr": 0.45,
+    "Green Shanks": {
+     "wr": 0.875,
      "games": 40,
      "ci": [
-      0.307,
-      0.602
+      0.739,
+      0.945
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.675,
+     "games": 40,
+     "ci": [
+      0.52,
+      0.799
      ]
     }
    }
   },
   {
-   "deck": "RB Sabo",
+   "deck": "Yellow Enel (OP05-098)",
    "vs": {
     "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
      "wr": 0.775,
@@ -3690,11 +3168,359 @@
      ]
     },
     "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.675,
+     "games": 40,
+     "ci": [
+      0.52,
+      0.799
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 0.7,
+     "games": 40,
+     "ci": [
+      0.546,
+      0.819
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.625,
+     "games": 40,
+     "ci": [
+      0.47,
+      0.758
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.175,
+     "games": 40,
+     "ci": [
+      0.087,
+      0.32
+     ]
+    },
+    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
+     "wr": 0.025,
+     "games": 40,
+     "ci": [
+      0.004,
+      0.129
+     ]
+    },
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.3,
+     "games": 40,
+     "ci": [
+      0.181,
+      0.454
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 0.975,
+     "games": 40,
+     "ci": [
+      0.871,
+      0.996
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.625,
+     "games": 40,
+     "ci": [
+      0.47,
+      0.758
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.85,
+     "games": 40,
+     "ci": [
+      0.709,
+      0.929
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.45,
+     "games": 40,
+     "ci": [
+      0.307,
+      0.602
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.35,
+     "games": 40,
+     "ci": [
+      0.221,
+      0.505
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    },
+    "Yellow Enel (OP05-098)": null,
+    "RG Luffy & Ace": {
+     "wr": 0.1,
+     "games": 40,
+     "ci": [
+      0.04,
+      0.231
+     ]
+    },
+    "Green Shanks": {
+     "wr": 0.4,
+     "games": 40,
+     "ci": [
+      0.263,
+      0.554
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.05,
+     "games": 40,
+     "ci": [
+      0.014,
+      0.165
+     ]
+    }
+   }
+  },
+  {
+   "deck": "RG Luffy & Ace",
+   "vs": {
+    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": {
      "wr": 0.9,
      "games": 40,
      "ci": [
       0.769,
       0.96
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.95,
+     "games": 40,
+     "ci": [
+      0.835,
+      0.986
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.875,
+     "games": 40,
+     "ci": [
+      0.739,
+      0.945
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.95,
+     "games": 40,
+     "ci": [
+      0.835,
+      0.986
+     ]
+    },
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.425,
+     "games": 40,
+     "ci": [
+      0.285,
+      0.578
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
+     "wr": 0.475,
+     "games": 40,
+     "ci": [
+      0.329,
+      0.625
+     ]
+    },
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.9,
+     "games": 40,
+     "ci": [
+      0.769,
+      0.96
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.7,
+     "games": 40,
+     "ci": [
+      0.546,
+      0.819
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.575,
+     "games": 40,
+     "ci": [
+      0.422,
+      0.715
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.9,
+     "games": 40,
+     "ci": [
+      0.769,
+      0.96
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.75,
+     "games": 40,
+     "ci": [
+      0.598,
+      0.858
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.35,
+     "games": 40,
+     "ci": [
+      0.221,
+      0.505
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.9,
+     "games": 40,
+     "ci": [
+      0.769,
+      0.96
+     ]
+    },
+    "RG Luffy & Ace": null,
+    "Green Shanks": {
+     "wr": 0.85,
+     "games": 40,
+     "ci": [
+      0.709,
+      0.929
+     ]
+    },
+    "RB Sabo": {
+     "wr": 0.575,
+     "games": 40,
+     "ci": [
+      0.422,
+      0.715
+     ]
+    }
+   }
+  },
+  {
+   "deck": "Green Shanks",
+   "vs": {
+    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
      ]
     },
     "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
@@ -3706,43 +3532,217 @@
      ]
     },
     "OP18 Saint Gunko 3C Yamato — Paparis99": {
-     "wr": 0.9,
+     "wr": 0.525,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.375,
+      0.671
      ]
     },
     "OP18 Saint Gunko — OrthranTCG": {
-     "wr": 0.9,
+     "wr": 0.625,
      "games": 40,
      "ci": [
-      0.769,
-      0.96
+      0.47,
+      0.758
      ]
     },
     "OP18 Spandam — saulvarela00": {
-     "wr": 0.85,
+     "wr": 0.725,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.572,
+      0.839
      ]
     },
     "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
+     ]
+    },
+    "OP18 Green Luffy (sim-built)": {
+     "wr": 0.275,
+     "games": 40,
+     "ci": [
+      0.161,
+      0.428
+     ]
+    },
+    "OP18 GP Franky (sim-built)": {
+     "wr": 1,
+     "games": 40,
+     "ci": [
+      0.912,
+      1
+     ]
+    },
+    "OP18 PB Saint Gunko (sim-built)": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
+     ]
+    },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.975,
+     "games": 40,
+     "ci": [
+      0.871,
+      0.996
+     ]
+    },
+    "OP18 RU Karoo (sim-built)": {
+     "wr": 0.075,
+     "games": 40,
+     "ci": [
+      0.026,
+      0.199
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.325,
+     "games": 40,
+     "ci": [
+      0.201,
+      0.48
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.5,
+     "games": 40,
+     "ci": [
+      0.352,
+      0.648
+     ]
+    },
+    "Blue Xebec": {
+     "wr": 0.125,
+     "games": 40,
+     "ci": [
+      0.055,
+      0.261
+     ]
+    },
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.6,
+     "games": 40,
+     "ci": [
+      0.446,
+      0.737
+     ]
+    },
+    "RG Luffy & Ace": {
+     "wr": 0.15,
+     "games": 40,
+     "ci": [
+      0.071,
+      0.291
+     ]
+    },
+    "Green Shanks": null,
+    "RB Sabo": {
      "wr": 0.2,
      "games": 40,
      "ci": [
       0.105,
       0.348
      ]
-    },
-    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
-     "wr": 0.575,
+    }
+   }
+  },
+  {
+   "deck": "RB Sabo",
+   "vs": {
+    "OP18 Saint Gunko — Paparis99 (testing, Nov 6)": {
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.422,
-      0.715
+      0.835,
+      0.986
+     ]
+    },
+    "OP18 Saint Gunko Full Knights — Paparis99": {
+     "wr": 0.975,
+     "games": 40,
+     "ci": [
+      0.871,
+      0.996
+     ]
+    },
+    "OP18 Saint Gunko Anti-Removal Zoro — Paparis99": {
+     "wr": 0.95,
+     "games": 40,
+     "ci": [
+      0.835,
+      0.986
+     ]
+    },
+    "OP18 Saint Gunko 3C Yamato — Paparis99": {
+     "wr": 0.875,
+     "games": 40,
+     "ci": [
+      0.739,
+      0.945
+     ]
+    },
+    "OP18 Saint Gunko — OrthranTCG": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
+     ]
+    },
+    "OP18 Spandam — saulvarela00": {
+     "wr": 0.925,
+     "games": 40,
+     "ci": [
+      0.801,
+      0.974
+     ]
+    },
+    "OP18 Karoo prototype — Par2Singular": {
+     "wr": 0.15,
+     "games": 40,
+     "ci": [
+      0.071,
+      0.291
+     ]
+    },
+    "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)": {
+     "wr": 0.65,
+     "games": 40,
+     "ci": [
+      0.495,
+      0.779
      ]
     },
     "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)": {
@@ -3754,19 +3754,19 @@
      ]
     },
     "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)": {
-     "wr": 0.8,
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.652,
-      0.895
+      0.835,
+      0.986
      ]
     },
     "OP18 Green Luffy (sim-built)": {
-     "wr": 0.85,
+     "wr": 0.825,
      "games": 40,
      "ci": [
-      0.709,
-      0.929
+      0.68,
+      0.913
      ]
     },
     "OP18 GP Franky (sim-built)": {
@@ -3778,14 +3778,6 @@
      ]
     },
     "OP18 PB Saint Gunko (sim-built)": {
-     "wr": 0.85,
-     "games": 40,
-     "ci": [
-      0.709,
-      0.929
-     ]
-    },
-    "OP18 BY Spandam (sim-built)": {
      "wr": 0.95,
      "games": 40,
      "ci": [
@@ -3793,7 +3785,39 @@
       0.986
      ]
     },
+    "OP18 BY Spandam (sim-built)": {
+     "wr": 0.975,
+     "games": 40,
+     "ci": [
+      0.871,
+      0.996
+     ]
+    },
     "OP18 RU Karoo (sim-built)": {
+     "wr": 0.4,
+     "games": 40,
+     "ci": [
+      0.263,
+      0.554
+     ]
+    },
+    "OP18 Blue Ms. All Sunday (sim-built)": {
+     "wr": 0.95,
+     "games": 40,
+     "ci": [
+      0.835,
+      0.986
+     ]
+    },
+    "RG Luffy (OP13-001)": {
+     "wr": 0.825,
+     "games": 40,
+     "ci": [
+      0.68,
+      0.913
+     ]
+    },
+    "Blue Xebec": {
      "wr": 0.325,
      "games": 40,
      "ci": [
@@ -3801,52 +3825,28 @@
       0.48
      ]
     },
-    "OP18 Blue Ms. All Sunday (sim-built)": {
-     "wr": 0.5,
+    "Yellow Enel (OP05-098)": {
+     "wr": 0.95,
      "games": 40,
      "ci": [
-      0.352,
-      0.648
+      0.835,
+      0.986
      ]
     },
-    "RG Luffy (OP13-001)": {
-     "wr": 0.7,
+    "RG Luffy & Ace": {
+     "wr": 0.425,
      "games": 40,
      "ci": [
-      0.546,
-      0.819
+      0.285,
+      0.578
      ]
     },
-    "Blue Xebec": {
+    "Green Shanks": {
      "wr": 0.8,
      "games": 40,
      "ci": [
       0.652,
       0.895
-     ]
-    },
-    "Yellow Enel (OP05-098)": {
-     "wr": 0.85,
-     "games": 40,
-     "ci": [
-      0.709,
-      0.929
-     ]
-    },
-    "RG Luffy & Ace": {
-     "wr": 0.375,
-     "games": 40,
-     "ci": [
-      0.242,
-      0.53
-     ]
-    },
-    "Green Shanks": {
-     "wr": 0.55,
-     "games": 40,
-     "ci": [
-      0.398,
-      0.693
      ]
     },
     "RB Sabo": null
@@ -3856,157 +3856,157 @@
  "overall": [
   {
    "deck": "OP18 Karoo prototype — Par2Singular",
-   "wr": 0.9,
+   "wr": 0.8845238095238095,
    "games": 840,
-   "first": 0.9,
-   "second": 0.9
+   "first": 0.8928571428571429,
+   "second": 0.8761904761904762
   },
   {
    "deck": "OP18 Karoo — Yumatalife (2nd, LogDuel OP18 tournament)",
-   "wr": 0.8642857142857143,
+   "wr": 0.8714285714285714,
    "games": 840,
-   "first": 0.8714285714285714,
-   "second": 0.8571428571428571
-  },
-  {
-   "deck": "RG Luffy & Ace",
-   "wr": 0.8166666666666667,
-   "games": 840,
-   "first": 0.8214285714285714,
-   "second": 0.8119047619047619
-  },
-  {
-   "deck": "OP18 Blue Ms. All Sunday (sim-built)",
-   "wr": 0.8083333333333333,
-   "games": 840,
-   "first": 0.8119047619047619,
-   "second": 0.8047619047619048
-  },
-  {
-   "deck": "OP18 RU Karoo (sim-built)",
-   "wr": 0.805952380952381,
-   "games": 840,
-   "first": 0.8,
-   "second": 0.8119047619047619
-  },
-  {
-   "deck": "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)",
-   "wr": 0.7261904761904762,
-   "games": 840,
-   "first": 0.7380952380952381,
-   "second": 0.7142857142857143
-  },
-  {
-   "deck": "RB Sabo",
-   "wr": 0.7,
-   "games": 840,
-   "first": 0.7142857142857143,
-   "second": 0.6857142857142857
-  },
-  {
-   "deck": "RG Luffy (OP13-001)",
-   "wr": 0.6273809523809524,
-   "games": 840,
-   "first": 0.6214285714285714,
-   "second": 0.6333333333333333
-  },
-  {
-   "deck": "OP18 Green Luffy (sim-built)",
-   "wr": 0.5154761904761904,
-   "games": 840,
-   "first": 0.5023809523809524,
-   "second": 0.5285714285714286
-  },
-  {
-   "deck": "Green Shanks",
-   "wr": 0.4369047619047619,
-   "games": 840,
-   "first": 0.4452380952380952,
-   "second": 0.42857142857142855
-  },
-  {
-   "deck": "Yellow Enel (OP05-098)",
-   "wr": 0.41785714285714287,
-   "games": 840,
-   "first": 0.4,
-   "second": 0.4357142857142857
-  },
-  {
-   "deck": "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)",
-   "wr": 0.40476190476190477,
-   "games": 840,
-   "first": 0.4142857142857143,
-   "second": 0.3952380952380952
-  },
-  {
-   "deck": "OP18 PB Saint Gunko (sim-built)",
-   "wr": 0.4023809523809524,
-   "games": 840,
-   "first": 0.40476190476190477,
-   "second": 0.4
+   "first": 0.8666666666666667,
+   "second": 0.8761904761904762
   },
   {
    "deck": "Blue Xebec",
-   "wr": 0.37023809523809526,
+   "wr": 0.844047619047619,
    "games": 840,
-   "first": 0.3619047619047619,
-   "second": 0.37857142857142856
+   "first": 0.8523809523809524,
+   "second": 0.8357142857142857
   },
   {
-   "deck": "OP18 Saint Gunko Full Knights — Paparis99",
-   "wr": 0.3392857142857143,
+   "deck": "RG Luffy & Ace",
+   "wr": 0.7928571428571428,
    "games": 840,
-   "first": 0.34523809523809523,
-   "second": 0.3333333333333333
+   "first": 0.7880952380952381,
+   "second": 0.7976190476190477
+  },
+  {
+   "deck": "OP18 RU Karoo (sim-built)",
+   "wr": 0.7916666666666666,
+   "games": 840,
+   "first": 0.8047619047619048,
+   "second": 0.7785714285714286
+  },
+  {
+   "deck": "RB Sabo",
+   "wr": 0.7595238095238095,
+   "games": 840,
+   "first": 0.7619047619047619,
+   "second": 0.7571428571428571
+  },
+  {
+   "deck": "OP18 Ms. All Sunday — Guts (1st, LogDuel OP18 tournament)",
+   "wr": 0.7404761904761905,
+   "games": 840,
+   "first": 0.7214285714285714,
+   "second": 0.7595238095238095
+  },
+  {
+   "deck": "OP18 Blue Ms. All Sunday (sim-built)",
+   "wr": 0.6023809523809524,
+   "games": 840,
+   "first": 0.6095238095238096,
+   "second": 0.5952380952380952
+  },
+  {
+   "deck": "OP18 Green Luffy (sim-built)",
+   "wr": 0.5869047619047619,
+   "games": 840,
+   "first": 0.5976190476190476,
+   "second": 0.5761904761904761
+  },
+  {
+   "deck": "RG Luffy (OP13-001)",
+   "wr": 0.5523809523809524,
+   "games": 840,
+   "first": 0.5738095238095238,
+   "second": 0.530952380952381
+  },
+  {
+   "deck": "Green Shanks",
+   "wr": 0.4773809523809524,
+   "games": 840,
+   "first": 0.46904761904761905,
+   "second": 0.4857142857142857
+  },
+  {
+   "deck": "Yellow Enel (OP05-098)",
+   "wr": 0.4369047619047619,
+   "games": 840,
+   "first": 0.4357142857142857,
+   "second": 0.4380952380952381
+  },
+  {
+   "deck": "OP18 PB Saint Gunko (sim-built)",
+   "wr": 0.3630952380952381,
+   "games": 840,
+   "first": 0.3619047619047619,
+   "second": 0.36428571428571427
   },
   {
    "deck": "OP18 Saint Gunko 3C Yamato — Paparis99",
-   "wr": 0.3357142857142857,
-   "games": 840,
-   "first": 0.3261904761904762,
-   "second": 0.34523809523809523
-  },
-  {
-   "deck": "OP18 Saint Gunko — Paparis99 (testing, Nov 6)",
-   "wr": 0.325,
-   "games": 840,
-   "first": 0.3380952380952381,
-   "second": 0.3119047619047619
-  },
-  {
-   "deck": "OP18 Saint Gunko Anti-Removal Zoro — Paparis99",
-   "wr": 0.3238095238095238,
+   "wr": 0.3202380952380952,
    "games": 840,
    "first": 0.30714285714285716,
-   "second": 0.3404761904761905
+   "second": 0.3333333333333333
   },
   {
    "deck": "OP18 Spandam — saulvarela00",
-   "wr": 0.30714285714285716,
+   "wr": 0.31666666666666665,
    "games": 840,
-   "first": 0.3119047619047619,
+   "first": 0.33095238095238094,
    "second": 0.30238095238095236
   },
   {
-   "deck": "OP18 Saint Gunko — OrthranTCG",
-   "wr": 0.2773809523809524,
+   "deck": "OP18 Saint Gunko — synthetichydra (4th, LogDuel OP18 tournament)",
+   "wr": 0.3142857142857143,
    "games": 840,
-   "first": 0.2904761904761905,
-   "second": 0.2642857142857143
+   "first": 0.319047619047619,
+   "second": 0.30952380952380953
+  },
+  {
+   "deck": "OP18 Saint Gunko — OrthranTCG",
+   "wr": 0.2976190476190476,
+   "games": 840,
+   "first": 0.30238095238095236,
+   "second": 0.29285714285714287
+  },
+  {
+   "deck": "OP18 Saint Gunko Full Knights — Paparis99",
+   "wr": 0.2857142857142857,
+   "games": 840,
+   "first": 0.27380952380952384,
+   "second": 0.2976190476190476
   },
   {
    "deck": "OP18 BY Spandam (sim-built)",
-   "wr": 0.24285714285714285,
+   "wr": 0.25833333333333336,
    "games": 840,
-   "first": 0.24047619047619048,
-   "second": 0.24523809523809523
+   "first": 0.2619047619047619,
+   "second": 0.25476190476190474
+  },
+  {
+   "deck": "OP18 Saint Gunko Anti-Removal Zoro — Paparis99",
+   "wr": 0.23214285714285715,
+   "games": 840,
+   "first": 0.23095238095238096,
+   "second": 0.23333333333333334
+  },
+  {
+   "deck": "OP18 Saint Gunko — Paparis99 (testing, Nov 6)",
+   "wr": 0.2261904761904762,
+   "games": 840,
+   "first": 0.2357142857142857,
+   "second": 0.21666666666666667
   },
   {
    "deck": "OP18 GP Franky (sim-built)",
-   "wr": 0.05238095238095238,
+   "wr": 0.04523809523809524,
    "games": 840,
-   "first": 0.04523809523809524,
-   "second": 0.05952380952380952
+   "first": 0.04047619047619048,
+   "second": 0.05
   }
  ],
  "games": 10120,
