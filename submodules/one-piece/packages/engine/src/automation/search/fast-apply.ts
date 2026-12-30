@@ -50,3 +50,25 @@ export function cloneApply(state: MatchState, command: EngineCommand): { state: 
   });
   return { state: draft, accepted: true };
 }
+
+/**
+ * Mutate `state` directly. Only for throw-away copies (imagined futures): the caller must own
+ * the state. A refused command is checked before anything moves, so the state stays usable.
+ */
+export function applyInPlace(state: MatchState, command: EngineCommand): { state: MatchState; accepted: boolean } {
+  const s = state as any;
+  const q = s.promptQueue as Array<{ status: string }>;
+  if (q.length > 12) s.promptQueue = q.filter((p, i) => p.status === "pending" || i >= q.length - 8);
+  s.logHistory = []; s.commandHistory = []; s.capabilityHistory = [];
+  if (s.eventHistory.length > 80) s.eventHistory = s.eventHistory.slice(-50);
+  const privateContext = privateChoicesForJoKenPo(state);
+  const result = applyQueuedCommandMutation(state, command, privateContext);
+  if (!result.accepted) return { state, accepted: false };
+  drainResolutionQueue(state);
+  rememberPrivateJoKenPoChoices(state, privateContext);
+  emitEvent(state, "commandAccepted", command.seat, {
+    visibility: command.seat === "judge" ? "judge" : "public",
+    data: { commandType: command.type },
+  });
+  return { state, accepted: true };
+}

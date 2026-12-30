@@ -18,7 +18,7 @@ import {
   recordCapabilityIssue,
 } from "../shared.ts";
 import { createChoicePrompt, enqueueJudgePrompt } from "../state.ts";
-import type { ContinuousCostProcess, MatchSeat, MatchState } from "../types.ts";
+import type { CardInstance, ContinuousCostProcess, MatchSeat, MatchState } from "../types.ts";
 
 // State inputs read by the existing condition/target evaluators. Prompt/log and
 // command bookkeeping must not reset a player's saved choice. K.O. history is
@@ -28,16 +28,36 @@ const immutableInputs = new WeakMap<MatchState, string>();
 // Fingerprints are pure functions of the state. While a caller only reads the
 // state (settlement, legal-move listing, bot decisions) one value can be reused
 // instead of serializing the whole match again for every power or cost lookup.
-let readScope: { state: MatchState; fingerprint: string | undefined } | null = null;
+let readScope: {
+  state: MatchState;
+  fingerprint: string | undefined;
+  permanent: CardInstance[] | undefined;
+} | null = null;
 export function withStableContinuousCostReads<T>(state: MatchState, read: () => T): T {
   if (readScope?.state === state) return read();
   const outer = readScope;
-  readScope = { state, fingerprint: undefined };
+  readScope = { state, fingerprint: undefined, permanent: undefined };
   try {
     return read();
   } finally {
     readScope = outer;
   }
+}
+
+/** Cards in a zone where permanent effects can apply that have any, in state order. */
+export function permanentEffectCards(state: MatchState): CardInstance[] {
+  const scoped = readScope?.state === state ? readScope : null;
+  if (scoped?.permanent) return scoped.permanent;
+  const found = Object.values(state.cards).filter(
+    (card) =>
+      (card.zone === "leader" ||
+        card.zone === "character" ||
+        card.zone === "stage" ||
+        card.zone === "hand") &&
+      (getCard(card.cardId).effects?.permanentEffects?.length ?? 0) > 0,
+  );
+  if (scoped) scoped.permanent = found;
+  return found;
 }
 
 export function continuousCostFingerprint(state: MatchState): string {
@@ -141,8 +161,11 @@ function otherSeat(seat: MatchSeat): MatchSeat {
   return seat === "south" ? "north" : "south";
 }
 
-function costModel(state: MatchState) {
-  const powerProfile = orderedPowerDependencies(state);
+function costModel(
+  state: MatchState,
+  knownProfile?: ReturnType<typeof orderedPowerDependencies>,
+) {
+  const powerProfile = (knownProfile ?? orderedPowerDependencies(state));
   const entries = continuousCostEntries(state, powerProfile.ordered);
   const absoluteSetters = permanentSetCostEntries(state);
   const hasAbsoluteSetter = absoluteSetters.length > 0;
@@ -550,7 +573,16 @@ export function settleContinuousCosts(state: MatchState): boolean {
   }
   if (state.promptQueue.some((prompt) => prompt.status === "pending" && prompt.seat !== "judge"))
     return false;
-  const powerProfile = orderedPowerDependencies(state);
+  // Same inputs as the last completed settlement: its answer still stands.
+  if (
+    liveFingerprint !== undefined &&
+    state.continuousCosts?.fingerprint === liveFingerprint &&
+    !state.continuousCosts.pending
+  )
+    return !state.continuousCosts.unsupported;
+  const powerProfile = withStableContinuousCostReads(state, () =>
+    orderedPowerDependencies(state),
+  );
   const entries = continuousCostEntries(state, powerProfile.ordered);
   const hasBaseCostSetting = Object.values(state.cards).some(
     (source) =>
@@ -569,11 +601,13 @@ export function settleContinuousCosts(state: MatchState): boolean {
     state.continuousCosts = undefined;
     return true;
   }
-  const fingerprint = continuousCostFingerprint(state);
+  const fingerprint = liveFingerprint ?? continuousCostFingerprint(state);
   if (state.continuousCosts?.fingerprint === fingerprint && !state.continuousCosts.pending)
     return !state.continuousCosts.unsupported;
   const prior = state.continuousCosts;
-  const model = costModel(state);
+  const model = withStableContinuousCostReads(state, () =>
+    costModel(state, powerProfile),
+  );
   const contributions = Object.fromEntries(
     entries.flatMap((entry) =>
       entry.actions

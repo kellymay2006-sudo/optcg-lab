@@ -6,6 +6,7 @@ import { getCard } from "../../../cards/src/runtime-catalog.ts";
 import type { Action, Condition, EffectTrigger, Keyword } from "@tcg/op-types";
 import type { CardInstance, MatchState } from "../types.ts";
 import { getSetBasePower } from "../shared.ts";
+import { permanentEffectCards } from "../engine/continuous-cost.ts";
 import { evaluateConditions } from "./conditions.ts";
 import { candidatePoolForTarget, matchesTargetFilter } from "./targeting.ts";
 
@@ -42,6 +43,30 @@ function actionIsDynamicModifier(
     (type === "playCost" && action.action === "modifyCost" && action.paymentOnly === true) ||
     (type === "counter" && action.action === "modifyCounter") ||
     (type === "lifeValue" && action.action === "modifyLifeValue")
+  );
+}
+
+const MODIFIER_ACTION = {
+  power: "modifyPower",
+  cost: "modifyCost",
+  playCost: "modifyCost",
+  counter: "modifyCounter",
+  lifeValue: "modifyLifeValue",
+} as const;
+
+/**
+ * Cards on the field or in hand whose printed permanent effects include one of these actions.
+ * Most cards have none, so every other card is skipped before its zone, negation and conditions
+ * are worked out. Callers still make those checks themselves.
+ */
+function permanentSources(
+  state: MatchState,
+  kinds: ReadonlyArray<Action["action"]>,
+): CardInstance[] {
+  return permanentEffectCards(state).filter((source) =>
+    getCard(source.cardId).effects!.permanentEffects!.some((effect) =>
+      effect.actions.some((action) => kinds.includes(action.action)),
+    ),
   );
 }
 
@@ -110,6 +135,7 @@ export function getPermanentActivationConditions(
 ): Condition[] {
   const conditions: Condition[] = [];
   for (const source of inPlaySources(state)) {
+    if (!getCard(source.cardId).effects?.permanentEffects?.length) continue;
     const effects = (getCard(source.cardId).effects?.permanentEffects ?? []).filter((effect) =>
       effect.actions.some((action) => action.action === "addActivationConditions"),
     );
@@ -154,7 +180,7 @@ export function isPlayedRestedByPermanentEffect(
   targetController: CardInstance["controller"],
   targetInstanceId: string,
 ): boolean {
-  for (const source of Object.values(state.cards)) {
+  for (const source of permanentSources(state, ["playRested"])) {
     if (
       !sourceIsInPlay(state, source.instanceId) ||
       sourceEffectsAreNegated(state, source.instanceId)
@@ -195,7 +221,7 @@ export function donGivenFromDonPhase(
   controller: CardInstance["controller"],
 ): number {
   let total = 0;
-  for (const source of Object.values(state.cards)) {
+  for (const source of permanentSources(state, ["giveDonFromDonPhase"])) {
     if (
       source.controller !== controller ||
       !sourceIsInPlay(state, source.instanceId) ||
@@ -302,7 +328,7 @@ export function isKoPreventedByModifier(
     });
   };
 
-  for (const permanentSource of Object.values(state.cards)) {
+  for (const permanentSource of permanentSources(state, ["cannotBeKod"])) {
     if (
       !sourceIsInPlay(state, permanentSource.instanceId) ||
       sourceEffectsAreNegated(state, permanentSource.instanceId)
@@ -375,7 +401,7 @@ export function isRestPreventedByPermanentEffect(
   active.add(evaluationKey);
 
   try {
-    for (const permanentSource of Object.values(state.cards)) {
+    for (const permanentSource of permanentSources(state, ["cannotBeRested"])) {
       if (
         !sourceIsInPlay(state, permanentSource.instanceId) ||
         sourceEffectsAreNegated(state, permanentSource.instanceId)
@@ -438,7 +464,8 @@ function effectsNegatedByPermanentEffect(
   active.add(evaluationKey);
 
   try {
-    for (const source of inPlaySources(state)) {
+    for (const source of permanentSources(state, ["negatePlayerEffects", "negateEffects"])) {
+      if (!sourceIsInPlay(state, source.instanceId)) continue;
       if (sourceEffectsAreNegatedByModifier(state, source.instanceId)) {
         continue;
       }
@@ -509,7 +536,7 @@ export function isCharacterRemovalPreventedByPermanentEffect(
   const target = state.cards[targetInstanceId];
   if (!target || target.zone !== "character") return false;
 
-  for (const source of Object.values(state.cards)) {
+  for (const source of permanentSources(state, ["cannotBeRemoved"])) {
     if (
       !sourceIsInPlay(state, source.instanceId) ||
       sourceEffectsAreNegated(state, source.instanceId)
@@ -801,7 +828,7 @@ export function getContinuousCardCost(
   const costs = evaluatingCosts.get(state) ?? new Map<string, number>();
   evaluatingCosts.set(state, costs);
   costs.set(targetInstanceId, Math.max(0, printedCost));
-  const sources = Object.values(state.cards).sort(
+  const sources = permanentSources(state, ["modifyCost"]).sort(
     (a, b) => Number(b.controller === state.activeSeat) - Number(a.controller === state.activeSeat),
   );
   const entries = sources.flatMap((source) => {
@@ -881,7 +908,7 @@ export function getPermanentModifierTotal(
 
   try {
     let total = 0;
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, [MODIFIER_ACTION[type]])) {
       const card = getCard(source.cardId);
       const sourceIsSelfInHand = source.instanceId === targetInstanceId && source.zone === "hand";
       if (
@@ -998,7 +1025,7 @@ export function getPermanentSetBasePower(
 
   try {
     let setBasePower: number | null = null;
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["setBasePower", "setBasePowerFrom"])) {
       const card = getCard(source.cardId);
       const relevantEffects = (card.effects?.permanentEffects ?? [])
         .map((effect, effectIndex) => ({
@@ -1102,7 +1129,7 @@ export function getPermanentSetBaseCost(
   active.add(evaluationKey);
   try {
     let result: number | null = null;
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["setBaseCost"])) {
       const effects = (getCard(source.cardId).effects?.permanentEffects ?? []).filter((effect) =>
         effect.actions.some((action) => action.action === "setBaseCost"),
       );
@@ -1150,7 +1177,7 @@ export function getPermanentSetBaseCost(
 
 /** Area-valid declarations; conditions and negation remain live evaluator checks. */
 export function permanentSetCostEntries(state: MatchState, targetInstanceId?: string) {
-  return Object.values(state.cards).flatMap((source) => {
+  return permanentSources(state, ["setCost"]).flatMap((source) => {
     const handApplies =
       source.zone === "hand" &&
       (targetInstanceId === undefined || source.instanceId === targetInstanceId);
@@ -1224,7 +1251,7 @@ export function getPermanentSetCounter(state: MatchState, targetInstanceId: stri
 
   try {
     let value: number | null = null;
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["setCounter"])) {
       const sourceIsSelfInHand = source.instanceId === targetInstanceId && source.zone === "hand";
       if (
         (!sourceIsInPlay(state, source.instanceId) && !sourceIsSelfInHand) ||
@@ -1286,7 +1313,7 @@ export function getPermanentKeywords(state: MatchState, targetInstanceId: string
 
   try {
     const keywords = new Set<Keyword>();
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["grantKeyword"])) {
       const card = getCard(source.cardId);
       const relevantEffects = (card.effects?.permanentEffects ?? []).filter((effect) =>
         effect.actions.some((action) => action.action === "grantKeyword"),
@@ -1360,7 +1387,7 @@ export function isAttackPreventedByPermanentEffect(
   active.add(evaluationKey);
 
   try {
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["cannotAttack"])) {
       if (
         !sourceIsInPlay(state, source.instanceId) ||
         sourceEffectsAreNegated(state, source.instanceId)
@@ -1430,7 +1457,7 @@ export function canAttackActiveByPermanentEffect(
   active.add(evaluationKey);
 
   try {
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["canAttackActive"])) {
       if (
         !sourceIsInPlay(state, source.instanceId) ||
         sourceEffectsAreNegated(state, source.instanceId)
@@ -1504,7 +1531,7 @@ export function isAttackTargetAllowedByPermanentEffects(
     }
     let hasNamedTargetRestriction = false;
     let matchesNamedTargetRestriction = false;
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["attackRestriction", "cannotAttackTargets"])) {
       if (
         !sourceIsInPlay(state, source.instanceId) ||
         sourceEffectsAreNegated(state, source.instanceId)
@@ -1605,7 +1632,7 @@ export function isRefreshPreventedByPermanentEffect(
   active.add(evaluationKey);
 
   try {
-    for (const source of Object.values(state.cards)) {
+    for (const source of permanentSources(state, ["freeze"])) {
       if (
         !sourceIsInPlay(state, source.instanceId) ||
         sourceEffectsAreNegated(state, source.instanceId)

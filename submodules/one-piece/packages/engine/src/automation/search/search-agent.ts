@@ -12,7 +12,7 @@ import type { EngineCommand, LegalCommandDescriptor, MatchSeat, MatchState } fro
 import { commandFromDescriptor, type OnePieceBotAgent, type OnePieceBotDecisionContext } from "../bot-strategies.ts";
 import { heuristicAgent } from "../heuristic-strategy.ts";
 import { getCardForInstance, getCardPower } from "../../shared.ts";
-import { cloneApply, trimmed } from "./fast-apply.ts";
+import { applyInPlace, trimmed } from "./fast-apply.ts";
 import { stepSafe } from "./fast-play.ts";
 
 export interface SearchOptions {
@@ -117,7 +117,7 @@ function expand(state: MatchState, seat: MatchSeat, legal: LegalCommandDescripto
 
 function rollout(state: MatchState, seat: MatchSeat, first: EngineCommand, opts: SearchOptions, random: () => number): number {
   const det = determinize(state, seat, random);
-  const r0 = cloneApply(det, first);
+  const r0 = applyInPlace(det, first);
   if (!r0.accepted) return -2; // illegal in this world: never pick it
   let s = r0.state;
   const stopAt = state.turnNumber + opts.horizonTurns + 1;
@@ -125,7 +125,7 @@ function rollout(state: MatchState, seat: MatchSeat, first: EngineCommand, opts:
   const ctx = { random };
   for (let i = 0; i < opts.maxRolloutCommands; i++) {
     if (s.status === "finished" || s.turnNumber >= stopAt) break;
-    const r = stepSafe(s, agents, ctx, cloneApply);
+    const r = stepSafe(s, agents, ctx, applyInPlace);
     if (!r.accepted) break;
     s = r.state;
   }

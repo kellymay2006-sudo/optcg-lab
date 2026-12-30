@@ -1,3 +1,4 @@
+import { withStableContinuousCostReads } from "../engine/continuous-cost.ts";
 import { getCard } from "../../../cards/src/runtime-catalog.ts";
 import type { Target, TargetFilter, TotalConstraint } from "@tcg/op-types";
 import {
@@ -355,7 +356,20 @@ export function selectionSatisfiesTotalConstraint(
   }
 }
 
+/** Listing candidates only reads the state, so one cost settlement check covers every card. */
 export function candidatePoolForTarget(
+  state: MatchState,
+  controller: MatchSeat,
+  sourceInstanceId: string | null,
+  target: Target,
+): { supported: boolean; candidateIds: string[] } {
+  if (!target.filters?.length) return candidatePool(state, controller, sourceInstanceId, target);
+  return withStableContinuousCostReads(state, () =>
+    candidatePool(state, controller, sourceInstanceId, target),
+  );
+}
+
+function candidatePool(
   state: MatchState,
   controller: MatchSeat,
   sourceInstanceId: string | null,
